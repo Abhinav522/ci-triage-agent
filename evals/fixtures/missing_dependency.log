@@ -1,0 +1,397 @@
+2026-07-28T18:43:11.549843Z 00O [0KRunning with gitlab-runner 19.2.0~pre.1355.g471b878c (471b878c)[0;m
+2026-07-28T18:43:11.549854Z 00O [0K  on green-5.saas-linux-small-amd64.runners-manager.gitlab.com/default xS6Vzpvoq, system ID: s_6b1e4f06fcfd[0;m
+2026-07-28T18:43:11.549859Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_HASH_CACHE_KEYS:true[0;m
+2026-07-28T18:43:11.549887Z 00O section_start:1785264191:prepare_executor[0K
+2026-07-28T18:43:11.549893Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+2026-07-28T18:43:11.685798Z 00O [0KUsing Docker executor with image docker:28 ...[0;m
+2026-07-28T18:43:14.622621Z 00O [0KStarting service docker:28-dind...[0;m
+2026-07-28T18:43:14.622635Z 00O [0KUsing effective pull policy of [always] for container docker:28-dind[0;m
+2026-07-28T18:43:14.623310Z 00O [0KPulling docker image docker:28-dind ...[0;m
+2026-07-28T18:43:19.152901Z 00O [0KUsing docker image sha256:6a68f64cf32d98b09a11c208de78f59f17c0a6fff33c13f11acac853d6aad5ae for docker:28-dind with digest docker@sha256:2a232a42256f70d78e3cc5d2b5d6b3276710a0de0596c145f627ecfae90282ac ...[0;m
+2026-07-28T18:43:22.100786Z 00O [0KWaiting for services to be up and running (timeout 30 seconds)...[0;m
+2026-07-28T18:43:23.657130Z 00O [0KUsing effective pull policy of [always] for container docker:28[0;m
+2026-07-28T18:43:23.657598Z 00O [0KPulling docker image docker:28 ...[0;m
+2026-07-28T18:43:24.055745Z 00O [0KUsing docker image sha256:6a68f64cf32d98b09a11c208de78f59f17c0a6fff33c13f11acac853d6aad5ae for docker:28 with digest docker@sha256:2a232a42256f70d78e3cc5d2b5d6b3276710a0de0596c145f627ecfae90282ac ...[0;m
+2026-07-28T18:43:24.055814Z 00O section_end:1785264204:prepare_executor[0K
+2026-07-28T18:43:24.055901Z 00O+section_start:1785264204:prepare_script[0K
+2026-07-28T18:43:24.055905Z 00O+[0K[36;1mPreparing environment[0;m[0;m
+2026-07-28T18:43:24.056533Z 00O [0KUsing effective pull policy of [always] for container sha256:561e9e73dd4c8408dd4330e29cbb463d691edb3a09de30655b04561d1a2d8007[0;m
+2026-07-28T18:43:24.326794Z 01O Running on runner-xs6vzpvoq-project-84864805-concurrent-0 via runner-xs6vzpvoq-s-l-s-amd64-1785264165-f9105126...
+2026-07-28T18:43:24.454765Z 00O section_end:1785264204:prepare_script[0K
+2026-07-28T18:43:24.455311Z 00O+section_start:1785264204:get_sources[0K
+2026-07-28T18:43:24.455319Z 00O+[0K[36;1mGetting source from Git repository[0;m[0;m
+2026-07-28T18:43:24.729747Z 01O [32;1mGitaly correlation ID: 987b0582a25d4f66adaf484fc1bc9fbf[0;m
+2026-07-28T18:43:24.733076Z 01O [32;1mFetching changes with git depth set to 20...[0;m
+2026-07-28T18:43:24.735085Z 01O Initialized empty Git repository in /builds/agentic-ai2180331/ci-triage-fixtures/.git/
+2026-07-28T18:43:24.736275Z 01O [32;1mCreated fresh repository.[0;m
+2026-07-28T18:43:25.286766Z 01O [32;1mChecking out d5631b77 as detached HEAD (ref is fail/missing-dependency)...[0;m
+2026-07-28T18:43:25.309161Z 01O 
+2026-07-28T18:43:25.309171Z 01O [32;1mSkipping Git submodules setup[0;m
+2026-07-28T18:43:25.309177Z 01O [32;1m$ git remote set-url origin "${CI_REPOSITORY_URL}" || echo 'Not a git repository; skipping'[0;m
+2026-07-28T18:43:25.439342Z 00O section_end:1785264205:get_sources[0K
+2026-07-28T18:43:25.440234Z 00O+section_start:1785264205:step_script[0K
+2026-07-28T18:43:25.440241Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+2026-07-28T18:43:25.440253Z 00O [0KUsing effective pull policy of [always] for container docker:28[0;m
+2026-07-28T18:43:25.441411Z 00O [0KUsing docker image sha256:6a68f64cf32d98b09a11c208de78f59f17c0a6fff33c13f11acac853d6aad5ae for docker:28 with digest docker@sha256:2a232a42256f70d78e3cc5d2b5d6b3276710a0de0596c145f627ecfae90282ac ...[0;m
+2026-07-28T18:43:25.727378Z 01O [32;1m$ docker build --progress=plain -t ci-triage-fixture:$CI_COMMIT_SHORT_SHA .[0;m
+2026-07-28T18:43:26.137531Z 01E #0 building with "default" instance using docker driver
+2026-07-28T18:43:26.137538Z 01E 
+2026-07-28T18:43:26.137539Z 01E #1 [internal] load build definition from Dockerfile
+2026-07-28T18:43:26.137540Z 01E #1 transferring dockerfile: 337B done
+2026-07-28T18:43:26.137541Z 01E #1 DONE 0.0s
+2026-07-28T18:43:26.137541Z 01E 
+2026-07-28T18:43:26.137542Z 01E #2 [internal] load metadata for docker.io/library/maven:3.9-eclipse-temurin-21
+2026-07-28T18:43:26.496701Z 01E #2 DONE 0.5s
+2026-07-28T18:43:26.496713Z 01E 
+2026-07-28T18:43:26.496714Z 01E #3 [internal] load metadata for docker.io/library/eclipse-temurin:21-jre
+2026-07-28T18:43:26.657615Z 01E #3 DONE 0.5s
+2026-07-28T18:43:26.657620Z 01E 
+2026-07-28T18:43:26.657620Z 01E #4 [internal] load .dockerignore
+2026-07-28T18:43:26.657621Z 01E #4 transferring context: 2B done
+2026-07-28T18:43:26.657642Z 01E #4 DONE 0.0s
+2026-07-28T18:43:26.657642Z 01E 
+2026-07-28T18:43:26.657642Z 01E #5 [internal] load build context
+2026-07-28T18:43:26.657643Z 01E #5 transferring context: 1.53kB done
+2026-07-28T18:43:26.657643Z 01E #5 DONE 0.0s
+2026-07-28T18:43:26.657644Z 01E 
+2026-07-28T18:43:26.657644Z 01E #6 [build 1/5] FROM docker.io/library/maven:3.9-eclipse-temurin-21@sha256:2b4496088e7b80ae10a8c9f74e574ea21380325a006ec684532ad6bad5bc7273
+2026-07-28T18:43:26.657645Z 01E #6 resolve docker.io/library/maven:3.9-eclipse-temurin-21@sha256:2b4496088e7b80ae10a8c9f74e574ea21380325a006ec684532ad6bad5bc7273 0.0s done
+2026-07-28T18:43:26.657654Z 01E #6 sha256:2b4496088e7b80ae10a8c9f74e574ea21380325a006ec684532ad6bad5bc7273 6.65kB / 6.65kB done
+2026-07-28T18:43:26.657655Z 01E #6 sha256:0bef3f122ac7c0928b2fbcdf444f98cbd2db0ef7a1193bfa121cd70fa22221ef 2.73kB / 2.73kB done
+2026-07-28T18:43:26.657655Z 01E #6 sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695 0B / 158.17MB 0.1s
+2026-07-28T18:43:26.657656Z 01E #6 sha256:649ffaf4ca822eca972dfb68bce8ef29182e2ab451847daf09360918bdb8356b 9.25kB / 9.25kB done
+2026-07-28T18:43:26.657656Z 01E #6 sha256:ca2678b20700c15185707964d9211b1a6406196114bf675f568b6025d37b3888 0B / 29.74MB 0.1s
+2026-07-28T18:43:26.657657Z 01E #6 sha256:f0b722184a7b5cd41d88fcfe6715ae56de236481a707a2996078170bc0ffd7ff 0B / 22.93MB 0.1s
+2026-07-28T18:43:26.857201Z 01E #6 sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695 16.78MB / 158.17MB 0.3s
+2026-07-28T18:43:26.857207Z 01E #6 sha256:ca2678b20700c15185707964d9211b1a6406196114bf675f568b6025d37b3888 29.74MB / 29.74MB 0.3s
+2026-07-28T18:43:26.857207Z 01E #6 sha256:f0b722184a7b5cd41d88fcfe6715ae56de236481a707a2996078170bc0ffd7ff 22.93MB / 22.93MB 0.3s done
+2026-07-28T18:43:26.857209Z 01E #6 sha256:f3203fa21b480c1257312dea0e6e7f0af55f7a0fa1c72b7fedbda4e5514c522b 0B / 158B 0.3s
+2026-07-28T18:43:27.056288Z 01E #6 sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695 35.65MB / 158.17MB 0.4s
+2026-07-28T18:43:27.056295Z 01E #6 sha256:f3203fa21b480c1257312dea0e6e7f0af55f7a0fa1c72b7fedbda4e5514c522b 158B / 158B 0.4s
+2026-07-28T18:43:27.056296Z 01E #6 extracting sha256:ca2678b20700c15185707964d9211b1a6406196114bf675f568b6025d37b3888
+2026-07-28T18:43:27.158489Z 01E #6 sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695 72.35MB / 158.17MB 0.6s
+2026-07-28T18:43:27.158493Z 01E #6 sha256:ca2678b20700c15185707964d9211b1a6406196114bf675f568b6025d37b3888 29.74MB / 29.74MB 0.5s done
+2026-07-28T18:43:27.158494Z 01E #6 sha256:f3203fa21b480c1257312dea0e6e7f0af55f7a0fa1c72b7fedbda4e5514c522b 158B / 158B 0.5s done
+2026-07-28T18:43:27.158494Z 01E #6 sha256:9f2f6b5a0f335e9292c7c3fb15e5eac8df7a40c54cca6151bbe57194184f4a2c 23.07MB / 24.95MB 0.6s
+2026-07-28T18:43:27.158495Z 01E #6 sha256:9cda2e1bab1def689538dc788de29713a5ae061975dd3bbe89de89e7035b9536 2.28kB / 2.28kB 0.5s done
+2026-07-28T18:43:27.158496Z 01E #6 sha256:46f53307f145fa97c89252d562bc4dcc803e9187b42c03a1cf3b2c7f1b449b6d 6.29MB / 9.36MB 0.6s
+2026-07-28T18:43:27.278993Z 01E #6 sha256:9f2f6b5a0f335e9292c7c3fb15e5eac8df7a40c54cca6151bbe57194184f4a2c 24.95MB / 24.95MB 0.7s
+2026-07-28T18:43:27.278997Z 01E #6 sha256:46f53307f145fa97c89252d562bc4dcc803e9187b42c03a1cf3b2c7f1b449b6d 9.36MB / 9.36MB 0.7s
+2026-07-28T18:43:27.382346Z 01E #6 sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695 93.32MB / 158.17MB 0.8s
+2026-07-28T18:43:27.382349Z 01E #6 sha256:9f2f6b5a0f335e9292c7c3fb15e5eac8df7a40c54cca6151bbe57194184f4a2c 24.95MB / 24.95MB 0.7s done
+2026-07-28T18:43:27.382349Z 01E #6 sha256:46f53307f145fa97c89252d562bc4dcc803e9187b42c03a1cf3b2c7f1b449b6d 9.36MB / 9.36MB 0.7s done
+2026-07-28T18:43:27.382350Z 01E #6 sha256:39bd7d79a71081c646aadfa0604f7a29367aa6eb6034c4b30cc92bf5a5cf621b 853B / 853B 0.8s done
+2026-07-28T18:43:27.382351Z 01E #6 sha256:764996f01d6f25c8fab2ee3732ca6fb511662b261669a0a71f7040bb84793beb 155B / 155B 0.8s done
+2026-07-28T18:43:27.483918Z 01E #6 sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695 110.10MB / 158.17MB 0.9s
+2026-07-28T18:43:27.585270Z 01E #6 sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695 126.88MB / 158.17MB 1.0s
+2026-07-28T18:43:27.685547Z 01E #6 sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695 142.61MB / 158.17MB 1.1s
+2026-07-28T18:43:27.859797Z 01E #6 sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695 157.29MB / 158.17MB 1.3s
+2026-07-28T18:43:28.357179Z 01E #6 extracting sha256:ca2678b20700c15185707964d9211b1a6406196114bf675f568b6025d37b3888 1.2s done
+2026-07-28T18:43:29.375017Z 01E #6 sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695 158.17MB / 158.17MB 2.8s done
+2026-07-28T18:43:29.375026Z 01E #6 extracting sha256:f0b722184a7b5cd41d88fcfe6715ae56de236481a707a2996078170bc0ffd7ff
+2026-07-28T18:43:29.893850Z 01E #6 extracting sha256:f0b722184a7b5cd41d88fcfe6715ae56de236481a707a2996078170bc0ffd7ff 0.5s done
+2026-07-28T18:43:30.009300Z 01E #6 extracting sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695
+2026-07-28T18:43:31.519903Z 01E #6 extracting sha256:f55c6b566db012d556e9bfd6be4c87a9982106f3bfb9e2b5b069c2995ae29695 1.5s done
+2026-07-28T18:43:31.519907Z 01E #6 extracting sha256:f3203fa21b480c1257312dea0e6e7f0af55f7a0fa1c72b7fedbda4e5514c522b done
+2026-07-28T18:43:31.519908Z 01E #6 extracting sha256:9cda2e1bab1def689538dc788de29713a5ae061975dd3bbe89de89e7035b9536 done
+2026-07-28T18:43:31.519909Z 01E #6 extracting sha256:9f2f6b5a0f335e9292c7c3fb15e5eac8df7a40c54cca6151bbe57194184f4a2c
+2026-07-28T18:43:32.420176Z 01E #6 extracting sha256:9f2f6b5a0f335e9292c7c3fb15e5eac8df7a40c54cca6151bbe57194184f4a2c 0.7s done
+2026-07-28T18:43:33.161684Z 01E #6 ...
+2026-07-28T18:43:33.161687Z 01E 
+2026-07-28T18:43:33.161687Z 01E #7 [runtime 1/3] FROM docker.io/library/eclipse-temurin:21-jre@sha256:273396ed5998598ed1091e8d72711c2d36980a0e65103859c55a4e977a41ffd3
+2026-07-28T18:43:33.161688Z 01E #7 resolve docker.io/library/eclipse-temurin:21-jre@sha256:273396ed5998598ed1091e8d72711c2d36980a0e65103859c55a4e977a41ffd3 0.0s done
+2026-07-28T18:43:33.161689Z 01E #7 sha256:273396ed5998598ed1091e8d72711c2d36980a0e65103859c55a4e977a41ffd3 5.92kB / 5.92kB done
+2026-07-28T18:43:33.161690Z 01E #7 sha256:45262a7ae83795d5ae65e1480ea0485283f04d162672cc3f1a80440e0ae79adb 9.00kB / 9.00kB done
+2026-07-28T18:43:33.161690Z 01E #7 sha256:b60266963794b5187cfe4bb634b816f98ffb597691d6a5b0b1818dcf7e65c265 2.13kB / 2.13kB done
+2026-07-28T18:43:33.161691Z 01E #7 sha256:ed819469700fe2cd94f44a7c218a84e40cda16dd2e7e5238cbdef33e6153d536 41.58MB / 41.58MB 1.3s done
+2026-07-28T18:43:33.161691Z 01E #7 sha256:a3679419df184857c0d317d7cdaad6187f6c0f0b68dd2ed58becf174e28f4c1b 393B / 393B 0.8s done
+2026-07-28T18:43:33.161692Z 01E #7 sha256:820c33f1b1afa9cdcb7dab800f87af0a725dc9881b30f5d96a5156a31a900565 20.12MB / 20.12MB 1.3s done
+2026-07-28T18:43:33.161693Z 01E #7 sha256:d7c3a38c1a14a0b4011b18c66436b3911759bc1f45f05cd6f80619a29236b991 53.12MB / 53.12MB 2.8s done
+2026-07-28T18:43:33.161693Z 01E #7 extracting sha256:ed819469700fe2cd94f44a7c218a84e40cda16dd2e7e5238cbdef33e6153d536 2.1s done
+2026-07-28T18:43:33.161694Z 01E #7 sha256:f1b04ce3f9e77fd6b1f4d45b7eeed34a40ecdf902eef54f050ccc304d0b3af81 160B / 160B 2.8s done
+2026-07-28T18:43:33.161694Z 01E #7 sha256:18afba83028d78fab1a12a4b288fd7d3033f98f61938e648ecf85efba8b04b23 2.28kB / 2.28kB 2.8s done
+2026-07-28T18:43:33.161695Z 01E #7 extracting sha256:a3679419df184857c0d317d7cdaad6187f6c0f0b68dd2ed58becf174e28f4c1b done
+2026-07-28T18:43:33.161696Z 01E #7 extracting sha256:820c33f1b1afa9cdcb7dab800f87af0a725dc9881b30f5d96a5156a31a900565 0.7s done
+2026-07-28T18:43:33.161696Z 01E #7 extracting sha256:d7c3a38c1a14a0b4011b18c66436b3911759bc1f45f05cd6f80619a29236b991 1.0s done
+2026-07-28T18:43:33.161697Z 01E #7 extracting sha256:f1b04ce3f9e77fd6b1f4d45b7eeed34a40ecdf902eef54f050ccc304d0b3af81 done
+2026-07-28T18:43:33.161697Z 01E #7 extracting sha256:18afba83028d78fab1a12a4b288fd7d3033f98f61938e648ecf85efba8b04b23 done
+2026-07-28T18:43:33.161704Z 01E #7 DONE 6.5s
+2026-07-28T18:43:33.161705Z 01E 
+2026-07-28T18:43:33.161729Z 01E #6 [build 1/5] FROM docker.io/library/maven:3.9-eclipse-temurin-21@sha256:2b4496088e7b80ae10a8c9f74e574ea21380325a006ec684532ad6bad5bc7273
+2026-07-28T18:43:33.161730Z 01E #6 extracting sha256:46f53307f145fa97c89252d562bc4dcc803e9187b42c03a1cf3b2c7f1b449b6d 0.1s done
+2026-07-28T18:43:33.161730Z 01E #6 extracting sha256:39bd7d79a71081c646aadfa0604f7a29367aa6eb6034c4b30cc92bf5a5cf621b done
+2026-07-28T18:43:33.161731Z 01E #6 ...
+2026-07-28T18:43:33.161731Z 01E 
+2026-07-28T18:43:33.161732Z 01E #8 [runtime 2/3] WORKDIR /app
+2026-07-28T18:43:37.848022Z 01E #8 DONE 4.8s
+2026-07-28T18:43:37.848025Z 01E 
+2026-07-28T18:43:37.848026Z 01E #6 [build 1/5] FROM docker.io/library/maven:3.9-eclipse-temurin-21@sha256:2b4496088e7b80ae10a8c9f74e574ea21380325a006ec684532ad6bad5bc7273
+2026-07-28T18:43:37.848026Z 01E #6 extracting sha256:764996f01d6f25c8fab2ee3732ca6fb511662b261669a0a71f7040bb84793beb done
+2026-07-28T18:43:37.949877Z 01E #6 DONE 11.4s
+2026-07-28T18:43:37.949882Z 01E 
+2026-07-28T18:43:37.949886Z 01E #9 [build 2/5] WORKDIR /build
+2026-07-28T18:43:37.949887Z 01E #9 DONE 0.0s
+2026-07-28T18:43:38.141412Z 01E 
+2026-07-28T18:43:38.141417Z 01E #10 [build 3/5] COPY pom.xml .
+2026-07-28T18:43:38.141418Z 01E #10 DONE 0.0s
+2026-07-28T18:43:38.141418Z 01E 
+2026-07-28T18:43:38.141419Z 01E #11 [build 4/5] COPY src ./src
+2026-07-28T18:43:38.141419Z 01E #11 DONE 0.0s
+2026-07-28T18:43:38.141420Z 01E 
+2026-07-28T18:43:38.141420Z 01E #12 [build 5/5] RUN mvn -B package
+2026-07-28T18:43:39.205572Z 01E #12 1.214 [INFO] Scanning for projects...
+2026-07-28T18:43:39.410399Z 01E #12 1.268 [INFO] 
+2026-07-28T18:43:39.410404Z 01E #12 1.269 [INFO] -------------------< com.example:ci-triage-fixtures >-------------------
+2026-07-28T18:43:39.410406Z 01E #12 1.269 [INFO] Building ci-triage-fixtures 1.0.0
+2026-07-28T18:43:39.410406Z 01E #12 1.269 [INFO]   from pom.xml
+2026-07-28T18:43:39.410407Z 01E #12 1.269 [INFO] --------------------------------[ jar ]---------------------------------
+2026-07-28T18:43:39.460717Z 01E #12 1.470 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.4.0/maven-resources-plugin-3.4.0.pom
+2026-07-28T18:43:43.025596Z 01E #12 5.034 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.4.0/maven-resources-plugin-3.4.0.pom (7.9 kB at 2.2 kB/s)
+2026-07-28T18:43:43.129882Z 01E #12 5.056 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/45/maven-plugins-45.pom
+2026-07-28T18:43:43.129889Z 01E #12 5.086 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/45/maven-plugins-45.pom (8.4 kB at 270 kB/s)
+2026-07-28T18:43:43.129890Z 01E #12 5.089 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/45/maven-parent-45.pom
+2026-07-28T18:43:43.129891Z 01E #12 5.127 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/45/maven-parent-45.pom (53 kB at 1.4 MB/s)
+2026-07-28T18:43:43.129892Z 01E #12 5.139 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/35/apache-35.pom
+2026-07-28T18:43:43.238977Z 01E #12 5.170 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/35/apache-35.pom (24 kB at 782 kB/s)
+2026-07-28T18:43:43.238979Z 01E #12 5.182 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.1/junit-bom-5.13.1.pom
+2026-07-28T18:43:43.238980Z 01E #12 5.212 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.1/junit-bom-5.13.1.pom (5.6 kB at 195 kB/s)
+2026-07-28T18:43:43.238981Z 01E #12 5.221 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.4.0/maven-resources-plugin-3.4.0.jar
+2026-07-28T18:43:43.238982Z 01E #12 5.248 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.4.0/maven-resources-plugin-3.4.0.jar (31 kB at 1.1 MB/s)
+2026-07-28T18:43:43.341289Z 01E #12 5.259 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.15.0/maven-compiler-plugin-3.15.0.pom
+2026-07-28T18:43:43.341293Z 01E #12 5.288 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.15.0/maven-compiler-plugin-3.15.0.pom (9.5 kB at 329 kB/s)
+2026-07-28T18:43:43.341294Z 01E #12 5.292 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/47/maven-plugins-47.pom
+2026-07-28T18:43:43.341295Z 01E #12 5.317 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/47/maven-plugins-47.pom (7.2 kB at 277 kB/s)
+2026-07-28T18:43:43.341295Z 01E #12 5.320 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/47/maven-parent-47.pom
+2026-07-28T18:43:43.341296Z 01E #12 5.347 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/47/maven-parent-47.pom (54 kB at 2.0 MB/s)
+2026-07-28T18:43:43.341297Z 01E #12 5.350 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/37/apache-37.pom
+2026-07-28T18:43:43.442475Z 01E #12 5.377 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/37/apache-37.pom (26 kB at 985 kB/s)
+2026-07-28T18:43:43.442477Z 01E #12 5.385 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.2/junit-bom-5.14.2.pom
+2026-07-28T18:43:43.442478Z 01E #12 5.409 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.2/junit-bom-5.14.2.pom (5.7 kB at 227 kB/s)
+2026-07-28T18:43:43.442479Z 01E #12 5.412 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.15.0/maven-compiler-plugin-3.15.0.jar
+2026-07-28T18:43:43.442480Z 01E #12 5.452 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.15.0/maven-compiler-plugin-3.15.0.jar (84 kB at 2.1 MB/s)
+2026-07-28T18:43:43.556567Z 01E #12 5.463 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.5.4/maven-surefire-plugin-3.5.4.pom
+2026-07-28T18:43:43.556573Z 01E #12 5.496 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.5.4/maven-surefire-plugin-3.5.4.pom (4.9 kB at 148 kB/s)
+2026-07-28T18:43:43.556574Z 01E #12 5.501 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire/3.5.4/surefire-3.5.4.pom
+2026-07-28T18:43:43.556575Z 01E #12 5.531 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire/3.5.4/surefire-3.5.4.pom (19 kB at 618 kB/s)
+2026-07-28T18:43:43.556576Z 01E #12 5.534 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/44/maven-parent-44.pom
+2026-07-28T18:43:43.556577Z 01E #12 5.564 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/44/maven-parent-44.pom (52 kB at 1.7 MB/s)
+2026-07-28T18:43:43.655587Z 01E #12 5.572 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/34/apache-34.pom
+2026-07-28T18:43:43.655588Z 01E #12 5.598 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/34/apache-34.pom (24 kB at 933 kB/s)
+2026-07-28T18:43:43.655589Z 01E #12 5.605 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.12.1/junit-bom-5.12.1.pom
+2026-07-28T18:43:43.655590Z 01E #12 5.628 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.12.1/junit-bom-5.12.1.pom (5.6 kB at 235 kB/s)
+2026-07-28T18:43:43.655613Z 01E #12 5.631 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.5.4/maven-surefire-plugin-3.5.4.jar
+2026-07-28T18:43:43.655614Z 01E #12 5.665 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/3.5.4/maven-surefire-plugin-3.5.4.jar (46 kB at 1.4 MB/s)
+2026-07-28T18:43:43.758766Z 01E #12 5.671 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.4.2/maven-jar-plugin-3.4.2.pom
+2026-07-28T18:43:43.758772Z 01E #12 5.696 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.4.2/maven-jar-plugin-3.4.2.pom (7.7 kB at 307 kB/s)
+2026-07-28T18:43:43.758773Z 01E #12 5.698 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/42/maven-plugins-42.pom
+2026-07-28T18:43:43.758774Z 01E #12 5.724 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/42/maven-plugins-42.pom (7.7 kB at 296 kB/s)
+2026-07-28T18:43:43.758775Z 01E #12 5.726 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/42/maven-parent-42.pom
+2026-07-28T18:43:43.758775Z 01E #12 5.752 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/42/maven-parent-42.pom (50 kB at 1.9 MB/s)
+2026-07-28T18:43:43.758776Z 01E #12 5.768 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/32/apache-32.pom
+2026-07-28T18:43:43.863374Z 01E #12 5.794 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/32/apache-32.pom (24 kB at 896 kB/s)
+2026-07-28T18:43:43.863376Z 01E #12 5.800 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.2/junit-bom-5.10.2.pom
+2026-07-28T18:43:43.863377Z 01E #12 5.826 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.2/junit-bom-5.10.2.pom (5.6 kB at 217 kB/s)
+2026-07-28T18:43:43.863377Z 01E #12 5.829 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.4.2/maven-jar-plugin-3.4.2.jar
+2026-07-28T18:43:43.863378Z 01E #12 5.852 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.4.2/maven-jar-plugin-3.4.2.jar (34 kB at 1.4 MB/s)
+2026-07-28T18:43:43.863379Z 01E #12 5.864 [INFO] 
+2026-07-28T18:43:43.863380Z 01E #12 5.864 [INFO] --- resources:3.4.0:resources (default-resources) @ ci-triage-fixtures ---
+2026-07-28T18:43:43.863380Z 01E #12 5.872 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.4.0/maven-filtering-3.4.0.pom
+2026-07-28T18:43:43.974417Z 01E #12 5.900 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.4.0/maven-filtering-3.4.0.pom (6.5 kB at 231 kB/s)
+2026-07-28T18:43:43.974419Z 01E #12 5.902 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/43/maven-shared-components-43.pom
+2026-07-28T18:43:43.974419Z 01E #12 5.929 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/43/maven-shared-components-43.pom (3.8 kB at 140 kB/s)
+2026-07-28T18:43:43.974420Z 01E #12 5.931 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/43/maven-parent-43.pom
+2026-07-28T18:43:43.974421Z 01E #12 5.956 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/43/maven-parent-43.pom (50 kB at 1.9 MB/s)
+2026-07-28T18:43:43.974422Z 01E #12 5.960 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/33/apache-33.pom
+2026-07-28T18:43:43.974423Z 01E #12 5.983 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/33/apache-33.pom (24 kB at 1.0 MB/s)
+2026-07-28T18:43:44.091512Z 01E #12 5.988 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.3/junit-bom-5.10.3.pom
+2026-07-28T18:43:44.091526Z 01E #12 6.011 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.3/junit-bom-5.10.3.pom (5.6 kB at 246 kB/s)
+2026-07-28T18:43:44.091527Z 01E #12 6.016 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.pom
+2026-07-28T18:43:44.091529Z 01E #12 6.043 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.pom (612 B at 22 kB/s)
+2026-07-28T18:43:44.091530Z 01E #12 6.045 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.pom
+2026-07-28T18:43:44.091531Z 01E #12 6.071 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.pom (2.7 kB at 106 kB/s)
+2026-07-28T18:43:44.091532Z 01E #12 6.073 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/1.7.36/slf4j-parent-1.7.36.pom
+2026-07-28T18:43:44.091533Z 01E #12 6.099 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/1.7.36/slf4j-parent-1.7.36.pom (14 kB at 542 kB/s)
+2026-07-28T18:43:44.213677Z 01E #12 6.104 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/plexus/plexus-build-api/0.0.7/plexus-build-api-0.0.7.pom
+2026-07-28T18:43:44.213679Z 01E #12 6.131 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/plexus/plexus-build-api/0.0.7/plexus-build-api-0.0.7.pom (3.2 kB at 119 kB/s)
+2026-07-28T18:43:44.213680Z 01E #12 6.133 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/spice/spice-parent/15/spice-parent-15.pom
+2026-07-28T18:43:44.213681Z 01E #12 6.161 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/spice/spice-parent/15/spice-parent-15.pom (8.4 kB at 298 kB/s)
+2026-07-28T18:43:44.213683Z 01E #12 6.163 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/forge/forge-parent/5/forge-parent-5.pom
+2026-07-28T18:43:44.213684Z 01E #12 6.189 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/forge/forge-parent/5/forge-parent-5.pom (8.4 kB at 322 kB/s)
+2026-07-28T18:43:44.213685Z 01E #12 6.193 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.2/plexus-utils-4.0.2.pom
+2026-07-28T18:43:44.213686Z 01E #12 6.223 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.2/plexus-utils-4.0.2.pom (13 kB at 427 kB/s)
+2026-07-28T18:43:44.328430Z 01E #12 6.226 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.1/plexus-xml-3.0.1.pom
+2026-07-28T18:43:44.328436Z 01E #12 6.255 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.1/plexus-xml-3.0.1.pom (3.7 kB at 127 kB/s)
+2026-07-28T18:43:44.328438Z 01E #12 6.257 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/18/plexus-18.pom
+2026-07-28T18:43:44.328440Z 01E #12 6.283 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/18/plexus-18.pom (29 kB at 1.1 MB/s)
+2026-07-28T18:43:44.328441Z 01E #12 6.287 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.27/plexus-interpolation-1.27.pom
+2026-07-28T18:43:44.328443Z 01E #12 6.312 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.27/plexus-interpolation-1.27.pom (3.0 kB at 126 kB/s)
+2026-07-28T18:43:44.328444Z 01E #12 6.313 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/16/plexus-16.pom
+2026-07-28T18:43:44.328485Z 01E #12 6.337 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/16/plexus-16.pom (28 kB at 1.2 MB/s)
+2026-07-28T18:43:44.432404Z 01E #12 6.341 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.1/junit-bom-5.10.1.pom
+2026-07-28T18:43:44.432412Z 01E #12 6.365 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.1/junit-bom-5.10.1.pom (5.6 kB at 235 kB/s)
+2026-07-28T18:43:44.432413Z 01E #12 6.371 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.pom
+2026-07-28T18:43:44.432414Z 01E #12 6.400 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.pom (20 kB at 677 kB/s)
+2026-07-28T18:43:44.432415Z 01E #12 6.405 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/69/commons-parent-69.pom
+2026-07-28T18:43:44.432416Z 01E #12 6.437 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/69/commons-parent-69.pom (77 kB at 2.5 MB/s)
+2026-07-28T18:43:44.432417Z 01E #12 6.441 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/31/apache-31.pom
+2026-07-28T18:43:44.549280Z 01E #12 6.465 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/31/apache-31.pom (24 kB at 980 kB/s)
+2026-07-28T18:43:44.549287Z 01E #12 6.471 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.0/commons-lang3-3.16.0.pom
+2026-07-28T18:43:44.549288Z 01E #12 6.496 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.0/commons-lang3-3.16.0.pom (31 kB at 1.2 MB/s)
+2026-07-28T18:43:44.549289Z 01E #12 6.499 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/72/commons-parent-72.pom
+2026-07-28T18:43:44.549290Z 01E #12 6.529 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/72/commons-parent-72.pom (78 kB at 2.6 MB/s)
+2026-07-28T18:43:44.549291Z 01E #12 6.534 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.11.0-M2/junit-bom-5.11.0-M2.pom
+2026-07-28T18:43:44.549292Z 01E #12 6.558 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.11.0-M2/junit-bom-5.11.0-M2.pom (5.7 kB at 238 kB/s)
+2026-07-28T18:43:44.650945Z 01E #12 6.561 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.pom
+2026-07-28T18:43:44.650950Z 01E #12 6.587 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.pom (33 kB at 1.2 MB/s)
+2026-07-28T18:43:44.650951Z 01E #12 6.591 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/92/commons-parent-92.pom
+2026-07-28T18:43:44.650953Z 01E #12 6.622 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/92/commons-parent-92.pom (80 kB at 2.5 MB/s)
+2026-07-28T18:43:44.650954Z 01E #12 6.628 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.4/junit-bom-5.13.4.pom
+2026-07-28T18:43:44.650955Z 01E #12 6.652 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.4/junit-bom-5.13.4.pom (5.7 kB at 236 kB/s)
+2026-07-28T18:43:44.650957Z 01E #12 6.660 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.4.0/maven-filtering-3.4.0.jar
+2026-07-28T18:43:44.754061Z 01E #12 6.685 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.4.0/maven-filtering-3.4.0.jar (56 kB at 2.2 MB/s)
+2026-07-28T18:43:44.754089Z 01E #12 6.686 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+2026-07-28T18:43:44.754090Z 01E #12 6.687 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/plexus/plexus-build-api/0.0.7/plexus-build-api-0.0.7.jar
+2026-07-28T18:43:44.754091Z 01E #12 6.688 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.2/plexus-utils-4.0.2.jar
+2026-07-28T18:43:44.754092Z 01E #12 6.689 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.1/plexus-xml-3.0.1.jar
+2026-07-28T18:43:44.754093Z 01E #12 6.691 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.27/plexus-interpolation-1.27.jar
+2026-07-28T18:43:44.754094Z 01E #12 6.718 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/plexus/plexus-build-api/0.0.7/plexus-build-api-0.0.7.jar (8.5 kB at 265 kB/s)
+2026-07-28T18:43:44.754095Z 01E #12 6.718 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar
+2026-07-28T18:43:44.754096Z 01E #12 6.763 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar (509 kB at 7.1 MB/s)
+2026-07-28T18:43:44.961780Z 01E #12 6.763 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar
+2026-07-28T18:43:44.961785Z 01E #12 6.798 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar (714 kB at 6.7 MB/s)
+2026-07-28T18:43:44.961786Z 01E #12 6.798 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.jar
+2026-07-28T18:43:44.961787Z 01E #12 6.820 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.jar (2.5 kB at 19 kB/s)
+2026-07-28T18:43:48.047076Z 01E #12 10.06 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.1/plexus-xml-3.0.1.jar (94 kB at 28 kB/s)
+2026-07-28T18:43:48.151182Z 01E #12 10.06 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar (41 kB at 12 kB/s)
+2026-07-28T18:43:48.151187Z 01E #12 10.07 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.2/plexus-utils-4.0.2.jar (193 kB at 57 kB/s)
+2026-07-28T18:43:48.151189Z 01E #12 10.09 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.27/plexus-interpolation-1.27.jar (86 kB at 25 kB/s)
+2026-07-28T18:43:48.151189Z 01E #12 10.15 [INFO] skip non existing resourceDirectory /build/src/main/resources
+2026-07-28T18:43:48.151190Z 01E #12 10.15 [INFO] 
+2026-07-28T18:43:48.151191Z 01E #12 10.15 [INFO] --- compiler:3.15.0:compile (default-compile) @ ci-triage-fixtures ---
+2026-07-28T18:43:48.151192Z 01E #12 10.16 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.pom
+2026-07-28T18:43:48.252030Z 01E #12 10.19 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.pom (2.4 kB at 79 kB/s)
+2026-07-28T18:43:48.252032Z 01E #12 10.19 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom
+2026-07-28T18:43:48.252033Z 01E #12 10.23 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom (11 kB at 342 kB/s)
+2026-07-28T18:43:48.252034Z 01E #12 10.23 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.pom
+2026-07-28T18:43:48.252035Z 01E #12 10.26 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.pom (5.9 kB at 211 kB/s)
+2026-07-28T18:43:48.377729Z 01E #12 10.26 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/39/maven-shared-components-39.pom
+2026-07-28T18:43:48.377731Z 01E #12 10.29 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/39/maven-shared-components-39.pom (3.2 kB at 111 kB/s)
+2026-07-28T18:43:48.377732Z 01E #12 10.30 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/39/maven-parent-39.pom
+2026-07-28T18:43:48.377733Z 01E #12 10.32 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/39/maven-parent-39.pom (48 kB at 1.6 MB/s)
+2026-07-28T18:43:48.377734Z 01E #12 10.33 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/29/apache-29.pom
+2026-07-28T18:43:48.377734Z 01E #12 10.35 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/29/apache-29.pom (21 kB at 767 kB/s)
+2026-07-28T18:43:48.377735Z 01E #12 10.36 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.pom
+2026-07-28T18:43:48.377736Z 01E #12 10.39 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.pom (20 kB at 705 kB/s)
+2026-07-28T18:43:48.547409Z 01E #12 10.39 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/52/commons-parent-52.pom
+2026-07-28T18:43:48.547414Z 01E #12 10.42 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/52/commons-parent-52.pom (79 kB at 2.6 MB/s)
+2026-07-28T18:43:48.547415Z 01E #12 10.42 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/23/apache-23.pom
+2026-07-28T18:43:48.547416Z 01E #12 10.45 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/23/apache-23.pom (18 kB at 709 kB/s)
+2026-07-28T18:43:48.547417Z 01E #12 10.45 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.7.2/junit-bom-5.7.2.pom
+2026-07-28T18:43:48.547417Z 01E #12 10.48 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.7.2/junit-bom-5.7.2.pom (5.1 kB at 182 kB/s)
+2026-07-28T18:43:48.547418Z 01E #12 10.49 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.pom
+2026-07-28T18:43:48.547419Z 01E #12 10.56 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.pom (4.7 kB at 67 kB/s)
+2026-07-28T18:43:48.666875Z 01E #12 10.56 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/19/maven-shared-components-19.pom
+2026-07-28T18:43:48.666880Z 01E #12 10.59 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/19/maven-shared-components-19.pom (6.4 kB at 227 kB/s)
+2026-07-28T18:43:48.666881Z 01E #12 10.59 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/23/maven-parent-23.pom
+2026-07-28T18:43:48.666882Z 01E #12 10.62 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/23/maven-parent-23.pom (33 kB at 1.1 MB/s)
+2026-07-28T18:43:48.666883Z 01E #12 10.62 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/13/apache-13.pom
+2026-07-28T18:43:48.666883Z 01E #12 10.65 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/13/apache-13.pom (14 kB at 537 kB/s)
+2026-07-28T18:43:48.666904Z 01E #12 10.65 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.pom
+2026-07-28T18:43:48.666905Z 01E #12 10.68 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.pom (4.1 kB at 151 kB/s)
+2026-07-28T18:43:48.790454Z 01E #12 10.68 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-languages/1.5.2/plexus-languages-1.5.2.pom
+2026-07-28T18:43:48.790462Z 01E #12 10.70 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-languages/1.5.2/plexus-languages-1.5.2.pom (3.9 kB at 148 kB/s)
+2026-07-28T18:43:48.790468Z 01E #12 10.70 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/24/plexus-24.pom
+2026-07-28T18:43:48.790469Z 01E #12 10.74 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/24/plexus-24.pom (31 kB at 981 kB/s)
+2026-07-28T18:43:48.790471Z 01E #12 10.74 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.pom
+2026-07-28T18:43:48.790472Z 01E #12 10.77 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.pom (18 kB at 609 kB/s)
+2026-07-28T18:43:48.790473Z 01E #12 10.77 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom
+2026-07-28T18:43:48.790475Z 01E #12 10.80 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom (6.6 kB at 243 kB/s)
+2026-07-28T18:43:48.903052Z 01E #12 10.80 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.16.2/plexus-compiler-api-2.16.2.pom
+2026-07-28T18:43:48.903058Z 01E #12 10.83 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.16.2/plexus-compiler-api-2.16.2.pom (1.4 kB at 43 kB/s)
+2026-07-28T18:43:48.903059Z 01E #12 10.84 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler/2.16.2/plexus-compiler-2.16.2.pom
+2026-07-28T18:43:48.903060Z 01E #12 10.86 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler/2.16.2/plexus-compiler-2.16.2.pom (7.5 kB at 302 kB/s)
+2026-07-28T18:43:48.903061Z 01E #12 10.86 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/25/plexus-25.pom
+2026-07-28T18:43:48.903062Z 01E #12 10.89 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/25/plexus-25.pom (31 kB at 1.3 MB/s)
+2026-07-28T18:43:48.903063Z 01E #12 10.89 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.1/junit-bom-5.14.1.pom
+2026-07-28T18:43:48.903063Z 01E #12 10.91 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.1/junit-bom-5.14.1.pom (5.7 kB at 246 kB/s)
+2026-07-28T18:43:49.003375Z 01E #12 10.92 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.16.2/plexus-compiler-manager-2.16.2.pom
+2026-07-28T18:43:49.003381Z 01E #12 10.95 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.16.2/plexus-compiler-manager-2.16.2.pom (1.3 kB at 40 kB/s)
+2026-07-28T18:43:49.003382Z 01E #12 10.95 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.16.2/plexus-compiler-javac-2.16.2.pom
+2026-07-28T18:43:49.003383Z 01E #12 10.98 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.16.2/plexus-compiler-javac-2.16.2.pom (1.3 kB at 52 kB/s)
+2026-07-28T18:43:49.003384Z 01E #12 10.98 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compilers/2.16.2/plexus-compilers-2.16.2.pom
+2026-07-28T18:43:49.003410Z 01E #12 11.00 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compilers/2.16.2/plexus-compilers-2.16.2.pom (1.6 kB at 63 kB/s)
+2026-07-28T18:43:49.003411Z 01E #12 11.01 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar
+2026-07-28T18:43:49.105562Z 01E #12 11.05 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar (126 kB at 3.4 MB/s)
+2026-07-28T18:43:49.105564Z 01E #12 11.05 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.jar
+2026-07-28T18:43:49.105565Z 01E #12 11.05 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar
+2026-07-28T18:43:49.105566Z 01E #12 11.05 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.jar
+2026-07-28T18:43:49.105567Z 01E #12 11.05 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.jar
+2026-07-28T18:43:49.105568Z 01E #12 11.05 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.jar
+2026-07-28T18:43:49.105569Z 01E #12 11.09 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar (327 kB at 8.8 MB/s)
+2026-07-28T18:43:49.105569Z 01E #12 11.09 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.jar (14 kB at 356 kB/s)
+2026-07-28T18:43:49.105570Z 01E #12 11.09 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.16.2/plexus-compiler-api-2.16.2.jar
+2026-07-28T18:43:49.105571Z 01E #12 11.09 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.16.2/plexus-compiler-manager-2.16.2.jar
+2026-07-28T18:43:49.105572Z 01E #12 11.09 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.2.0/qdox-2.2.0.jar (353 kB at 8.8 MB/s)
+2026-07-28T18:43:49.105572Z 01E #12 11.09 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.16.2/plexus-compiler-javac-2.16.2.jar
+2026-07-28T18:43:49.105573Z 01E #12 11.10 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.5.2/plexus-java-1.5.2.jar (57 kB at 1.1 MB/s)
+2026-07-28T18:43:49.105574Z 01E #12 11.11 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.jar (151 kB at 2.7 MB/s)
+2026-07-28T18:43:49.105575Z 01E #12 11.11 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.16.2/plexus-compiler-manager-2.16.2.jar (5.2 kB at 89 kB/s)
+2026-07-28T18:43:49.105576Z 01E #12 11.11 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.16.2/plexus-compiler-api-2.16.2.jar (29 kB at 477 kB/s)
+2026-07-28T18:43:49.314126Z 01E #12 11.12 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.16.2/plexus-compiler-javac-2.16.2.jar (30 kB at 467 kB/s)
+2026-07-28T18:43:49.314132Z 01E #12 11.17 [INFO] Recompiling the module because of changed source code.
+2026-07-28T18:43:49.314133Z 01E #12 11.17 [INFO] Compiling 1 source file with javac [debug release 21] to target/classes
+2026-07-28T18:43:49.484415Z 01E #12 11.49 [INFO] -------------------------------------------------------------
+2026-07-28T18:43:49.484420Z 01E #12 11.49 [ERROR] COMPILATION ERROR : 
+2026-07-28T18:43:49.484445Z 01E #12 11.49 [INFO] -------------------------------------------------------------
+2026-07-28T18:43:49.484446Z 01E #12 11.49 [ERROR] /build/src/main/java/com/example/App.java:[3,32] package org.apache.commons.lang3 does not exist
+2026-07-28T18:43:49.484446Z 01E #12 11.49 [ERROR] /build/src/main/java/com/example/App.java:[7,28] cannot find symbol
+2026-07-28T18:43:49.484447Z 01E #12 11.49   symbol:   variable StringUtils
+2026-07-28T18:43:49.484448Z 01E #12 11.49   location: class com.example.App
+2026-07-28T18:43:49.484448Z 01E #12 11.49 [INFO] 2 errors 
+2026-07-28T18:43:49.484449Z 01E #12 11.49 [INFO] -------------------------------------------------------------
+2026-07-28T18:43:49.572724Z 01E #12 11.49 [INFO] ------------------------------------------------------------------------
+2026-07-28T18:43:49.572729Z 01E #12 11.49 [INFO] BUILD FAILURE
+2026-07-28T18:43:49.572730Z 01E #12 11.49 [INFO] ------------------------------------------------------------------------
+2026-07-28T18:43:49.572731Z 01E #12 11.50 [INFO] Total time:  10.300 s
+2026-07-28T18:43:49.572732Z 01E #12 11.50 [INFO] Finished at: 2026-07-28T18:43:49Z
+2026-07-28T18:43:49.572733Z 01E #12 11.50 [INFO] ------------------------------------------------------------------------
+2026-07-28T18:43:49.572734Z 01E #12 11.50 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project ci-triage-fixtures: Compilation failure: Compilation failure: 
+2026-07-28T18:43:49.572736Z 01E #12 11.50 [ERROR] /build/src/main/java/com/example/App.java:[3,32] package org.apache.commons.lang3 does not exist
+2026-07-28T18:43:49.572737Z 01E #12 11.50 [ERROR] /build/src/main/java/com/example/App.java:[7,28] cannot find symbol
+2026-07-28T18:43:49.572738Z 01E #12 11.50 [ERROR]   symbol:   variable StringUtils
+2026-07-28T18:43:49.572739Z 01E #12 11.50 [ERROR]   location: class com.example.App
+2026-07-28T18:43:49.572739Z 01E #12 11.50 [ERROR] -> [Help 1]
+2026-07-28T18:43:49.572740Z 01E #12 11.50 [ERROR] 
+2026-07-28T18:43:49.572741Z 01E #12 11.50 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+2026-07-28T18:43:49.572742Z 01E #12 11.50 [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+2026-07-28T18:43:49.572743Z 01E #12 11.50 [ERROR] 
+2026-07-28T18:43:49.572743Z 01E #12 11.50 [ERROR] For more information about the errors and possible solutions, please read the following articles:
+2026-07-28T18:43:49.572744Z 01E #12 11.50 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+2026-07-28T18:43:49.572745Z 01E #12 ERROR: process "/bin/sh -c mvn -B package" did not complete successfully: exit code: 1
+2026-07-28T18:43:49.572746Z 01E ------
+2026-07-28T18:43:49.572747Z 01E  > [build 5/5] RUN mvn -B package:
+2026-07-28T18:43:49.572748Z 01E 11.50 [ERROR] /build/src/main/java/com/example/App.java:[7,28] cannot find symbol
+2026-07-28T18:43:49.572748Z 01E 11.50 [ERROR]   symbol:   variable StringUtils
+2026-07-28T18:43:49.572749Z 01E 11.50 [ERROR]   location: class com.example.App
+2026-07-28T18:43:49.572750Z 01E 11.50 [ERROR] -> [Help 1]
+2026-07-28T18:43:49.572751Z 01E 11.50 [ERROR] 
+2026-07-28T18:43:49.572751Z 01E 11.50 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+2026-07-28T18:43:49.572752Z 01E 11.50 [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+2026-07-28T18:43:49.572753Z 01E 11.50 [ERROR] 
+2026-07-28T18:43:49.572754Z 01E 11.50 [ERROR] For more information about the errors and possible solutions, please read the following articles:
+2026-07-28T18:43:49.572755Z 01E 11.50 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+2026-07-28T18:43:49.572756Z 01E ------
+2026-07-28T18:43:49.573499Z 01E Dockerfile:6
+2026-07-28T18:43:49.573505Z 01E --------------------
+2026-07-28T18:43:49.573506Z 01E    4 |     COPY pom.xml .
+2026-07-28T18:43:49.573506Z 01E    5 |     COPY src ./src
+2026-07-28T18:43:49.573507Z 01E    6 | >>> RUN mvn -B package
+2026-07-28T18:43:49.573543Z 01E    7 |     
+2026-07-28T18:43:49.573544Z 01E    8 |     # ---- runtime stage ----
+2026-07-28T18:43:49.573544Z 01E --------------------
+2026-07-28T18:43:49.573545Z 01E ERROR: failed to build: failed to solve: process "/bin/sh -c mvn -B package" did not complete successfully: exit code: 1
+2026-07-28T18:43:49.706419Z 00O section_end:1785264229:step_script[0K
+2026-07-28T18:43:49.707151Z 00O+section_start:1785264229:cleanup_file_variables[0K
+2026-07-28T18:43:49.707158Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+2026-07-28T18:43:50.075419Z 00O section_end:1785264230:cleanup_file_variables[0K
+2026-07-28T18:43:50.548259Z 00O [31;1mERROR: Job failed: exit code 1[0;m

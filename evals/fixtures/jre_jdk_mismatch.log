@@ -1,0 +1,784 @@
+2026-08-03T19:50:25.276904Z 00O [0KRunning with gitlab-runner 19.2.0~pre.1355.g471b878c (471b878c)[0;m
+2026-08-03T19:50:25.276921Z 00O [0K  on green-9.saas-linux-small-amd64.runners-manager.gitlab.com/default DwpUx52LH, system ID: s_1ebf8ee13054[0;m
+2026-08-03T19:50:25.276927Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_HASH_CACHE_KEYS:true[0;m
+2026-08-03T19:50:25.276959Z 00O section_start:1785786625:prepare_executor[0K
+2026-08-03T19:50:25.276963Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+2026-08-03T19:50:25.431771Z 00O [0KUsing Docker executor with image docker:28 ...[0;m
+2026-08-03T19:50:30.297613Z 00O [0KStarting service docker:28-dind...[0;m
+2026-08-03T19:50:30.297631Z 00O [0KUsing effective pull policy of [always] for container docker:28-dind[0;m
+2026-08-03T19:50:30.298506Z 00O [0KPulling docker image docker:28-dind ...[0;m
+2026-08-03T19:50:37.932347Z 00O [0KUsing docker image sha256:6a68f64cf32d98b09a11c208de78f59f17c0a6fff33c13f11acac853d6aad5ae for docker:28-dind with digest docker@sha256:2a232a42256f70d78e3cc5d2b5d6b3276710a0de0596c145f627ecfae90282ac ...[0;m
+2026-08-03T19:50:40.921541Z 00O [0KWaiting for services to be up and running (timeout 30 seconds)...[0;m
+2026-08-03T19:50:44.852556Z 00O [0KUsing effective pull policy of [always] for container docker:28[0;m
+2026-08-03T19:50:44.853251Z 00O [0KPulling docker image docker:28 ...[0;m
+2026-08-03T19:50:45.281871Z 00O [0KUsing docker image sha256:6a68f64cf32d98b09a11c208de78f59f17c0a6fff33c13f11acac853d6aad5ae for docker:28 with digest docker@sha256:2a232a42256f70d78e3cc5d2b5d6b3276710a0de0596c145f627ecfae90282ac ...[0;m
+2026-08-03T19:50:45.281942Z 00O section_end:1785786645:prepare_executor[0K
+2026-08-03T19:50:45.282040Z 00O+section_start:1785786645:prepare_script[0K
+2026-08-03T19:50:45.282045Z 00O+[0K[36;1mPreparing environment[0;m[0;m
+2026-08-03T19:50:45.283330Z 00O [0KUsing effective pull policy of [always] for container sha256:fe172bd30333a80b0be53949b14d13ae6ca99b2c8d68fac117e81d09d0f8197b[0;m
+2026-08-03T19:50:45.728100Z 01O Running on runner-dwpux52lh-project-84864805-concurrent-0 via runner-dwpux52lh-s-l-s-amd64-1785786562-52962556...
+2026-08-03T19:50:45.933773Z 00O section_end:1785786645:prepare_script[0K
+2026-08-03T19:50:45.934332Z 00O+section_start:1785786645:get_sources[0K
+2026-08-03T19:50:45.934338Z 00O+[0K[36;1mGetting source from Git repository[0;m[0;m
+2026-08-03T19:50:46.441434Z 01O [32;1mGitaly correlation ID: df5e066873e94da6945aab0ff153132e[0;m
+2026-08-03T19:50:46.449837Z 01O [32;1mFetching changes with git depth set to 20...[0;m
+2026-08-03T19:50:46.455034Z 01O Initialized empty Git repository in /builds/agentic-ai2180331/ci-triage-fixtures/.git/
+2026-08-03T19:50:46.459277Z 01O [32;1mCreated fresh repository.[0;m
+2026-08-03T19:50:47.080483Z 01O [32;1mChecking out 2bb4b76a as detached HEAD (ref is fail/jre-jdk-mismatch)...[0;m
+2026-08-03T19:50:47.132438Z 01O 
+2026-08-03T19:50:47.132443Z 01O [32;1mSkipping Git submodules setup[0;m
+2026-08-03T19:50:47.132564Z 01O [32;1m$ git remote set-url origin "${CI_REPOSITORY_URL}" || echo 'Not a git repository; skipping'[0;m
+2026-08-03T19:50:47.336642Z 00O section_end:1785786647:get_sources[0K
+2026-08-03T19:50:47.337555Z 00O+section_start:1785786647:step_script[0K
+2026-08-03T19:50:47.337564Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+2026-08-03T19:50:47.337576Z 00O [0KUsing effective pull policy of [always] for container docker:28[0;m
+2026-08-03T19:50:47.339627Z 00O [0KUsing docker image sha256:6a68f64cf32d98b09a11c208de78f59f17c0a6fff33c13f11acac853d6aad5ae for docker:28 with digest docker@sha256:2a232a42256f70d78e3cc5d2b5d6b3276710a0de0596c145f627ecfae90282ac ...[0;m
+2026-08-03T19:50:47.801550Z 01O [32;1m$ docker build --progress=plain -t ci-triage-fixture:$CI_COMMIT_SHORT_SHA .[0;m
+2026-08-03T19:50:48.411314Z 01E #0 building with "default" instance using docker driver
+2026-08-03T19:50:48.411318Z 01E 
+2026-08-03T19:50:48.411318Z 01E #1 [internal] load build definition from Dockerfile
+2026-08-03T19:50:48.411319Z 01E #1 transferring dockerfile: 835B done
+2026-08-03T19:50:48.411320Z 01E #1 DONE 0.1s
+2026-08-03T19:50:48.411320Z 01E 
+2026-08-03T19:50:48.411320Z 01E #2 [internal] load metadata for docker.io/library/eclipse-temurin:21-jre
+2026-08-03T19:50:48.798145Z 01E #2 DONE 0.5s
+2026-08-03T19:50:48.902744Z 01E 
+2026-08-03T19:50:48.902749Z 01E #3 [internal] load .dockerignore
+2026-08-03T19:50:48.903846Z 01E #3 transferring context: 2B done
+2026-08-03T19:50:48.903848Z 01E #3 DONE 0.0s
+2026-08-03T19:50:48.903849Z 01E 
+2026-08-03T19:50:48.903849Z 01E #4 [internal] load build context
+2026-08-03T19:50:48.903850Z 01E #4 transferring context: 1.72kB done
+2026-08-03T19:50:48.903888Z 01E #4 DONE 0.0s
+2026-08-03T19:50:48.903889Z 01E 
+2026-08-03T19:50:48.903898Z 01E #5 [build 1/6] FROM docker.io/library/eclipse-temurin:21-jre@sha256:273396ed5998598ed1091e8d72711c2d36980a0e65103859c55a4e977a41ffd3
+2026-08-03T19:50:48.903899Z 01E #5 resolve docker.io/library/eclipse-temurin:21-jre@sha256:273396ed5998598ed1091e8d72711c2d36980a0e65103859c55a4e977a41ffd3 0.0s done
+2026-08-03T19:50:49.067186Z 01E #5 sha256:b60266963794b5187cfe4bb634b816f98ffb597691d6a5b0b1818dcf7e65c265 2.13kB / 2.13kB done
+2026-08-03T19:50:49.067189Z 01E #5 sha256:45262a7ae83795d5ae65e1480ea0485283f04d162672cc3f1a80440e0ae79adb 9.00kB / 9.00kB done
+2026-08-03T19:50:49.067190Z 01E #5 sha256:ed819469700fe2cd94f44a7c218a84e40cda16dd2e7e5238cbdef33e6153d536 14.60MB / 41.58MB 0.2s
+2026-08-03T19:50:49.067190Z 01E #5 sha256:820c33f1b1afa9cdcb7dab800f87af0a725dc9881b30f5d96a5156a31a900565 0B / 20.12MB 0.2s
+2026-08-03T19:50:49.067191Z 01E #5 sha256:273396ed5998598ed1091e8d72711c2d36980a0e65103859c55a4e977a41ffd3 5.92kB / 5.92kB done
+2026-08-03T19:50:49.067191Z 01E #5 sha256:a3679419df184857c0d317d7cdaad6187f6c0f0b68dd2ed58becf174e28f4c1b 393B / 393B 0.2s done
+2026-08-03T19:50:49.067192Z 01E #5 sha256:d7c3a38c1a14a0b4011b18c66436b3911759bc1f45f05cd6f80619a29236b991 0B / 53.12MB 0.2s
+2026-08-03T19:50:49.189023Z 01E #5 sha256:ed819469700fe2cd94f44a7c218a84e40cda16dd2e7e5238cbdef33e6153d536 39.85MB / 41.58MB 0.3s
+2026-08-03T19:50:49.189028Z 01E #5 sha256:820c33f1b1afa9cdcb7dab800f87af0a725dc9881b30f5d96a5156a31a900565 13.63MB / 20.12MB 0.3s
+2026-08-03T19:50:49.368394Z 01E #5 sha256:820c33f1b1afa9cdcb7dab800f87af0a725dc9881b30f5d96a5156a31a900565 20.12MB / 20.12MB 0.5s
+2026-08-03T19:50:49.368398Z 01E #5 sha256:d7c3a38c1a14a0b4011b18c66436b3911759bc1f45f05cd6f80619a29236b991 32.51MB / 53.12MB 0.5s
+2026-08-03T19:50:49.545874Z 01E #5 sha256:ed819469700fe2cd94f44a7c218a84e40cda16dd2e7e5238cbdef33e6153d536 41.58MB / 41.58MB 0.6s done
+2026-08-03T19:50:49.545877Z 01E #5 sha256:820c33f1b1afa9cdcb7dab800f87af0a725dc9881b30f5d96a5156a31a900565 20.12MB / 20.12MB 0.6s done
+2026-08-03T19:50:49.545878Z 01E #5 sha256:d7c3a38c1a14a0b4011b18c66436b3911759bc1f45f05cd6f80619a29236b991 53.12MB / 53.12MB 0.6s
+2026-08-03T19:50:49.545879Z 01E #5 sha256:f1b04ce3f9e77fd6b1f4d45b7eeed34a40ecdf902eef54f050ccc304d0b3af81 0B / 160B 0.6s
+2026-08-03T19:50:49.545879Z 01E #5 sha256:18afba83028d78fab1a12a4b288fd7d3033f98f61938e648ecf85efba8b04b23 0B / 2.28kB 0.6s
+2026-08-03T19:50:49.545880Z 01E #5 extracting sha256:ed819469700fe2cd94f44a7c218a84e40cda16dd2e7e5238cbdef33e6153d536
+2026-08-03T19:50:49.652747Z 01E #5 sha256:f1b04ce3f9e77fd6b1f4d45b7eeed34a40ecdf902eef54f050ccc304d0b3af81 160B / 160B 0.7s
+2026-08-03T19:50:49.652751Z 01E #5 sha256:18afba83028d78fab1a12a4b288fd7d3033f98f61938e648ecf85efba8b04b23 2.28kB / 2.28kB 0.7s
+2026-08-03T19:50:49.879124Z 01E #5 sha256:d7c3a38c1a14a0b4011b18c66436b3911759bc1f45f05cd6f80619a29236b991 53.12MB / 53.12MB 0.9s done
+2026-08-03T19:50:49.879129Z 01E #5 sha256:f1b04ce3f9e77fd6b1f4d45b7eeed34a40ecdf902eef54f050ccc304d0b3af81 160B / 160B 0.9s done
+2026-08-03T19:50:49.879129Z 01E #5 sha256:18afba83028d78fab1a12a4b288fd7d3033f98f61938e648ecf85efba8b04b23 2.28kB / 2.28kB 0.9s done
+2026-08-03T19:50:52.814604Z 01E #5 extracting sha256:ed819469700fe2cd94f44a7c218a84e40cda16dd2e7e5238cbdef33e6153d536 3.3s done
+2026-08-03T19:50:52.944577Z 01E #5 extracting sha256:a3679419df184857c0d317d7cdaad6187f6c0f0b68dd2ed58becf174e28f4c1b
+2026-08-03T19:50:53.131506Z 01E #5 extracting sha256:a3679419df184857c0d317d7cdaad6187f6c0f0b68dd2ed58becf174e28f4c1b done
+2026-08-03T19:50:53.131510Z 01E #5 extracting sha256:820c33f1b1afa9cdcb7dab800f87af0a725dc9881b30f5d96a5156a31a900565 0.1s
+2026-08-03T19:50:54.088251Z 01E #5 extracting sha256:820c33f1b1afa9cdcb7dab800f87af0a725dc9881b30f5d96a5156a31a900565 1.1s done
+2026-08-03T19:50:54.223824Z 01E #5 extracting sha256:d7c3a38c1a14a0b4011b18c66436b3911759bc1f45f05cd6f80619a29236b991
+2026-08-03T19:50:55.418442Z 01E #5 extracting sha256:d7c3a38c1a14a0b4011b18c66436b3911759bc1f45f05cd6f80619a29236b991 1.2s done
+2026-08-03T19:50:55.418474Z 01E #5 extracting sha256:f1b04ce3f9e77fd6b1f4d45b7eeed34a40ecdf902eef54f050ccc304d0b3af81
+2026-08-03T19:50:55.574121Z 01E #5 extracting sha256:f1b04ce3f9e77fd6b1f4d45b7eeed34a40ecdf902eef54f050ccc304d0b3af81 done
+2026-08-03T19:50:55.574125Z 01E #5 extracting sha256:18afba83028d78fab1a12a4b288fd7d3033f98f61938e648ecf85efba8b04b23 done
+2026-08-03T19:50:55.574127Z 01E #5 DONE 6.7s
+2026-08-03T19:50:55.724304Z 01E 
+2026-08-03T19:50:55.724310Z 01E #6 [runtime 2/3] WORKDIR /app
+2026-08-03T19:50:57.743431Z 01E #6 DONE 2.2s
+2026-08-03T19:50:57.743435Z 01E 
+2026-08-03T19:50:57.743435Z 01E #7 [build 2/6] RUN apt-get update && apt-get install -y --no-install-recommends maven     && rm -rf /var/lib/apt/lists/*
+2026-08-03T19:50:57.743436Z 01E #7 0.564 Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+2026-08-03T19:50:57.743437Z 01E #7 0.754 Get:2 http://archive.ubuntu.com/ubuntu resolute InRelease [136 kB]
+2026-08-03T19:50:57.743437Z 01E #7 0.897 Get:3 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Packages [11.2 kB]
+2026-08-03T19:50:57.743438Z 01E #7 1.166 Get:4 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [419 kB]
+2026-08-03T19:50:57.743439Z 01E #7 1.227 Get:5 http://archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+2026-08-03T19:50:57.743439Z 01E #7 1.470 Get:6 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [185 kB]
+2026-08-03T19:50:57.743440Z 01E #7 1.564 Get:7 http://archive.ubuntu.com/ubuntu resolute-backports InRelease [136 kB]
+2026-08-03T19:50:57.743440Z 01E #7 1.797 Get:8 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [355 kB]
+2026-08-03T19:50:57.743441Z 01E #7 1.902 Get:9 http://archive.ubuntu.com/ubuntu resolute/main amd64 Packages [1,874 kB]
+2026-08-03T19:50:57.977796Z 01E #7 2.239 Get:10 http://archive.ubuntu.com/ubuntu resolute/restricted amd64 Packages [189 kB]
+2026-08-03T19:50:57.977800Z 01E #7 2.249 Get:11 http://archive.ubuntu.com/ubuntu resolute/multiverse amd64 Packages [352 kB]
+2026-08-03T19:50:57.977800Z 01E #7 2.270 Get:12 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Packages [20.1 MB]
+2026-08-03T19:50:58.364287Z 01E #7 2.807 Get:13 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [497 kB]
+2026-08-03T19:50:58.543340Z 01E #7 2.818 Get:14 http://archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [13.4 kB]
+2026-08-03T19:50:58.543344Z 01E #7 2.819 Get:15 http://archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [368 kB]
+2026-08-03T19:50:58.543345Z 01E #7 2.828 Get:16 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [280 kB]
+2026-08-03T19:50:58.543346Z 01E #7 2.836 Get:17 http://archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Packages [567 B]
+2026-08-03T19:50:59.152104Z 01E #7 3.595 Fetched 25.2 MB in 3s (8,070 kB/s)
+2026-08-03T19:50:59.152108Z 01E #7 3.595 Reading package lists...
+2026-08-03T19:51:00.581784Z 01E #7 4.874 Reading package lists...
+2026-08-03T19:51:01.773957Z 01E #7 6.066 Building dependency tree...
+2026-08-03T19:51:02.097038Z 01E #7 6.540 Reading state information...
+2026-08-03T19:51:02.301571Z 01E #7 6.635 Solving dependencies...
+2026-08-03T19:51:02.675149Z 01E #7 7.118 The following additional packages will be installed:
+2026-08-03T19:51:02.833923Z 01E #7 7.119   ca-certificates-java default-jre-headless java-common libaopalliance-java
+2026-08-03T19:51:02.833928Z 01E #7 7.119   libapache-pom-java libasm-java libatinject-jsr330-api-java libcdi-api-java
+2026-08-03T19:51:02.833929Z 01E #7 7.119   libcommons-cli-java libcommons-codec-java libcommons-io-java
+2026-08-03T19:51:02.833929Z 01E #7 7.119   libcommons-lang3-java libcommons-logging-java libcommons-parent-java
+2026-08-03T19:51:02.833930Z 01E #7 7.119   liberror-prone-java libgeronimo-annotation-1.3-spec-java
+2026-08-03T19:51:02.833930Z 01E #7 7.119   libgeronimo-interceptor-3.0-spec-java libguava-java libguice-java
+2026-08-03T19:51:02.833958Z 01E #7 7.119   libhttpclient-java libhttpcore-java libjansi-java libjpeg-turbo8 libjpeg8
+2026-08-03T19:51:02.833959Z 01E #7 7.119   libjsoup-java libjsr305-java liblcms2-2 libmaven-parent-java
+2026-08-03T19:51:02.833959Z 01E #7 7.119   libmaven-resolver-java libmaven-shared-utils-java libmaven3-core-java
+2026-08-03T19:51:02.833960Z 01E #7 7.119   libnspr4 libnss3 libpcsclite1 libplexus-cipher-java
+2026-08-03T19:51:02.833960Z 01E #7 7.119   libplexus-classworlds-java libplexus-component-annotations-java
+2026-08-03T19:51:02.833961Z 01E #7 7.119   libplexus-interpolation-java libplexus-sec-dispatcher-java
+2026-08-03T19:51:02.833961Z 01E #7 7.120   libplexus-utils2-java libsisu-inject-java libsisu-plexus-java libslf4j-java
+2026-08-03T19:51:02.833962Z 01E #7 7.121   libwagon-file-java libwagon-http-java libwagon-provider-api-java
+2026-08-03T19:51:02.833962Z 01E #7 7.122   openjdk-25-jre-headless
+2026-08-03T19:51:02.833963Z 01E #7 7.126 Suggested packages:
+2026-08-03T19:51:02.833963Z 01E #7 7.126   default-jre libatinject-jsr330-api-java-doc libel-api-java
+2026-08-03T19:51:02.833964Z 01E #7 7.126   libavalon-framework-java libexcalibur-logkit-java liblog4j1.2-java
+2026-08-03T19:51:02.833964Z 01E #7 7.126   libjsoup-java-doc libjsr305-java-doc liblcms2-utils liblogback-java pcscd
+2026-08-03T19:51:02.833965Z 01E #7 7.126   libplexus-utils2-java-doc junit4 testng libnss-mdns fonts-dejavu-extra
+2026-08-03T19:51:02.833965Z 01E #7 7.126   fonts-ipafont-gothic fonts-ipafont-mincho fonts-wqy-microhei
+2026-08-03T19:51:02.833966Z 01E #7 7.126   | fonts-wqy-zenhei fonts-indic
+2026-08-03T19:51:02.833966Z 01E #7 7.126 Recommended packages:
+2026-08-03T19:51:02.833967Z 01E #7 7.126   libcups2t64 libharfbuzz0b libasound2t64
+2026-08-03T19:51:02.879644Z 01E #7 7.322 The following NEW packages will be installed:
+2026-08-03T19:51:03.037821Z 01E #7 7.324   ca-certificates-java default-jre-headless java-common libaopalliance-java
+2026-08-03T19:51:03.037826Z 01E #7 7.324   libapache-pom-java libasm-java libatinject-jsr330-api-java libcdi-api-java
+2026-08-03T19:51:03.037826Z 01E #7 7.324   libcommons-cli-java libcommons-codec-java libcommons-io-java
+2026-08-03T19:51:03.037827Z 01E #7 7.324   libcommons-lang3-java libcommons-logging-java libcommons-parent-java
+2026-08-03T19:51:03.037828Z 01E #7 7.325   liberror-prone-java libgeronimo-annotation-1.3-spec-java
+2026-08-03T19:51:03.037828Z 01E #7 7.326   libgeronimo-interceptor-3.0-spec-java libguava-java libguice-java
+2026-08-03T19:51:03.037829Z 01E #7 7.326   libhttpclient-java libhttpcore-java libjansi-java libjpeg-turbo8 libjpeg8
+2026-08-03T19:51:03.037829Z 01E #7 7.326   libjsoup-java libjsr305-java liblcms2-2 libmaven-parent-java
+2026-08-03T19:51:03.037830Z 01E #7 7.326   libmaven-resolver-java libmaven-shared-utils-java libmaven3-core-java
+2026-08-03T19:51:03.037830Z 01E #7 7.326   libnspr4 libnss3 libpcsclite1 libplexus-cipher-java
+2026-08-03T19:51:03.037831Z 01E #7 7.326   libplexus-classworlds-java libplexus-component-annotations-java
+2026-08-03T19:51:03.037831Z 01E #7 7.326   libplexus-interpolation-java libplexus-sec-dispatcher-java
+2026-08-03T19:51:03.037832Z 01E #7 7.328   libplexus-utils2-java libsisu-inject-java libsisu-plexus-java libslf4j-java
+2026-08-03T19:51:03.037833Z 01E #7 7.329   libwagon-file-java libwagon-http-java libwagon-provider-api-java maven
+2026-08-03T19:51:03.037833Z 01E #7 7.330   openjdk-25-jre-headless
+2026-08-03T19:51:03.125459Z 01E #7 7.568 0 upgraded, 48 newly installed, 0 to remove and 20 not upgraded.
+2026-08-03T19:51:03.125462Z 01E #7 7.568 Need to get 72.8 MB of archives.
+2026-08-03T19:51:03.125463Z 01E #7 7.568 After this operation, 269 MB of additional disk space will be used.
+2026-08-03T19:51:03.125464Z 01E #7 7.568 Get:1 http://archive.ubuntu.com/ubuntu resolute/main amd64 ca-certificates-java all 20260311 [11.3 kB]
+2026-08-03T19:51:03.234826Z 01E #7 7.661 Get:2 http://archive.ubuntu.com/ubuntu resolute/main amd64 java-common all 0.77 [6,682 B]
+2026-08-03T19:51:03.234829Z 01E #7 7.678 Get:3 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 liblcms2-2 amd64 2.17-1ubuntu0.2 [169 kB]
+2026-08-03T19:51:03.530348Z 01E #7 7.973 Get:4 http://archive.ubuntu.com/ubuntu resolute/main amd64 libjpeg-turbo8 amd64 2.1.5-4ubuntu4 [153 kB]
+2026-08-03T19:51:03.652415Z 01E #7 8.053 Get:5 http://archive.ubuntu.com/ubuntu resolute/main amd64 libjpeg8 amd64 8c-2ubuntu12 [2,142 B]
+2026-08-03T19:51:03.652421Z 01E #7 8.054 Get:6 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnspr4 amd64 2:4.38.2-1ubuntu1 [118 kB]
+2026-08-03T19:51:03.652422Z 01E #7 8.095 Get:7 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libnss3 amd64 2:3.120-1ubuntu2.1 [1,515 kB]
+2026-08-03T19:51:03.844894Z 01E #7 8.288 Get:8 http://archive.ubuntu.com/ubuntu resolute/main amd64 libpcsclite1 amd64 2.4.1-1 [24.6 kB]
+2026-08-03T19:51:03.996801Z 01E #7 8.289 Get:9 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 openjdk-25-jre-headless amd64 25.0.3+9-2~26.04.2 [59.0 MB]
+2026-08-03T19:51:05.514171Z 01E #7 9.957 Get:10 http://archive.ubuntu.com/ubuntu resolute/main amd64 default-jre-headless amd64 2:1.25-77 [2,986 B]
+2026-08-03T19:51:05.621082Z 01E #7 9.958 Get:11 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libapache-pom-java all 33-2build1 [5,976 B]
+2026-08-03T19:51:05.621085Z 01E #7 9.959 Get:12 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libasm-java all 9.9.1-1 [390 kB]
+2026-08-03T19:51:05.621086Z 01E #7 9.962 Get:13 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libatinject-jsr330-api-java all 1.0+ds1-6build1 [5,032 B]
+2026-08-03T19:51:05.621087Z 01E #7 9.962 Get:14 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libgeronimo-interceptor-3.0-spec-java all 1.0.1-5fakesyncbuild1 [8,338 B]
+2026-08-03T19:51:05.621088Z 01E #7 9.963 Get:15 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libcdi-api-java all 1.2-4build1 [55.0 kB]
+2026-08-03T19:51:05.621088Z 01E #7 9.963 Get:16 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libcommons-cli-java all 1.6.0-1 [59.9 kB]
+2026-08-03T19:51:05.621089Z 01E #7 9.964 Get:17 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libcommons-parent-java all 56-1build1 [11.1 kB]
+2026-08-03T19:51:05.621090Z 01E #7 9.965 Get:18 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libcommons-codec-java all 1.18.0-1 [303 kB]
+2026-08-03T19:51:05.621090Z 01E #7 10.05 Get:19 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libcommons-io-java all 2.19.0-1 [491 kB]
+2026-08-03T19:51:05.621091Z 01E #7 10.06 Get:20 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libcommons-lang3-java all 3.17.0-2 [603 kB]
+2026-08-03T19:51:05.752904Z 01E #7 10.08 Get:21 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libcommons-logging-java all 1.3.0-1ubuntu1 [63.8 kB]
+2026-08-03T19:51:05.752908Z 01E #7 10.08 Get:22 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libjsr305-java all 0.1~+svn49-12 [27.0 kB]
+2026-08-03T19:51:05.752908Z 01E #7 10.08 Get:23 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libguava-java all 32.0.1-1build1 [2,690 kB]
+2026-08-03T19:51:05.752909Z 01E #7 10.20 Get:24 http://archive.ubuntu.com/ubuntu resolute/universe amd64 liberror-prone-java all 2.18.0-1build1 [22.7 kB]
+2026-08-03T19:51:05.886951Z 01E #7 10.20 Get:25 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libgeronimo-annotation-1.3-spec-java all 1.3-1build1 [11.3 kB]
+2026-08-03T19:51:05.886955Z 01E #7 10.20 Get:26 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libaopalliance-java all 20070526-7 [8,166 B]
+2026-08-03T19:51:05.886956Z 01E #7 10.20 Get:27 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libguice-java all 5.1.0-1build1 [926 kB]
+2026-08-03T19:51:05.886956Z 01E #7 10.21 Get:28 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libhttpcore-java all 4.4.16-1build1 [615 kB]
+2026-08-03T19:51:05.886957Z 01E #7 10.24 Get:29 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libhttpclient-java all 4.5.14-1build1 [1,256 kB]
+2026-08-03T19:51:05.886958Z 01E #7 10.27 Get:30 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libjansi-java all 2.4.2-1 [83.3 kB]
+2026-08-03T19:51:05.886982Z 01E #7 10.27 Get:31 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libjsoup-java all 1.15.3-1build1 [409 kB]
+2026-08-03T19:51:05.886983Z 01E #7 10.28 Get:32 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libmaven-parent-java all 43-2build1 [6,372 B]
+2026-08-03T19:51:05.886984Z 01E #7 10.33 Get:33 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libplexus-utils2-java all 3.4.2-1build1 [257 kB]
+2026-08-03T19:51:06.071894Z 01E #7 10.33 Get:34 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libwagon-provider-api-java all 3.5.3-2 [48.0 kB]
+2026-08-03T19:51:06.071900Z 01E #7 10.34 Get:35 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libmaven-resolver-java all 1.9.25-1 [733 kB]
+2026-08-03T19:51:06.071900Z 01E #7 10.35 Get:36 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libslf4j-java all 1.7.32-2 [141 kB]
+2026-08-03T19:51:06.071901Z 01E #7 10.35 Get:37 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libmaven-shared-utils-java all 3.4.2-1build1 [136 kB]
+2026-08-03T19:51:06.071902Z 01E #7 10.42 Get:38 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libplexus-cipher-java all 2.0-1build1 [14.2 kB]
+2026-08-03T19:51:06.071902Z 01E #7 10.42 Get:39 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libplexus-classworlds-java all 2.7.0-1build1 [50.4 kB]
+2026-08-03T19:51:06.071903Z 01E #7 10.42 Get:40 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libplexus-component-annotations-java all 2.1.1-1build1 [6,036 B]
+2026-08-03T19:51:06.071904Z 01E #7 10.42 Get:41 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libplexus-interpolation-java all 1.27-1build1 [76.3 kB]
+2026-08-03T19:51:06.071905Z 01E #7 10.42 Get:42 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libplexus-sec-dispatcher-java all 2.0-3build1 [27.6 kB]
+2026-08-03T19:51:06.071905Z 01E #7 10.51 Get:43 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libsisu-inject-java all 0.3.5-1build1 [350 kB]
+2026-08-03T19:51:06.313973Z 01E #7 10.52 Get:44 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libsisu-plexus-java all 0.3.5-1build1 [182 kB]
+2026-08-03T19:51:06.313977Z 01E #7 10.52 Get:45 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libmaven3-core-java all 3.9.12-1 [1,666 kB]
+2026-08-03T19:51:06.313978Z 01E #7 10.56 Get:46 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libwagon-file-java all 3.5.3-2 [7,954 B]
+2026-08-03T19:51:06.313979Z 01E #7 10.56 Get:47 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libwagon-http-java all 3.5.3-2 [48.7 kB]
+2026-08-03T19:51:06.313980Z 01E #7 10.61 Get:48 http://archive.ubuntu.com/ubuntu resolute/universe amd64 maven all 3.9.12-1 [18.5 kB]
+2026-08-03T19:51:06.373722Z 01E #7 10.82 debconf: unable to initialize frontend: Dialog
+2026-08-03T19:51:06.373727Z 01E #7 10.82 debconf: (TERM is not set, so the dialog frontend is not usable.)
+2026-08-03T19:51:06.373727Z 01E #7 10.82 debconf: falling back to frontend: Readline
+2026-08-03T19:51:06.534865Z 01E #7 10.82 debconf: unable to initialize frontend: Readline
+2026-08-03T19:51:06.534870Z 01E #7 10.82 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 48.)
+2026-08-03T19:51:06.534874Z 01E #7 10.82 debconf: falling back to frontend: Teletype
+2026-08-03T19:51:06.534875Z 01E #7 10.83 debconf: unable to initialize frontend: Teletype
+2026-08-03T19:51:06.534875Z 01E #7 10.83 debconf: (This frontend requires a controlling tty.)
+2026-08-03T19:51:06.534876Z 01E #7 10.83 debconf: falling back to frontend: Noninteractive
+2026-08-03T19:51:08.686640Z 01E #7 13.13 Fetched 72.8 MB in 3s (22.5 MB/s)
+2026-08-03T19:51:08.829274Z 01E #7 13.18 Selecting previously unselected package ca-certificates-java.
+2026-08-03T19:51:08.829305Z 01E #7 13.18 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 10083 files and directories currently installed.)
+2026-08-03T19:51:08.829307Z 01E #7 13.19 Preparing to unpack .../00-ca-certificates-java_20260311_all.deb ...
+2026-08-03T19:51:08.829308Z 01E #7 13.20 Unpacking ca-certificates-java (20260311) ...
+2026-08-03T19:51:08.829309Z 01E #7 13.27 Selecting previously unselected package java-common.
+2026-08-03T19:51:08.965511Z 01E #7 13.27 Preparing to unpack .../01-java-common_0.77_all.deb ...
+2026-08-03T19:51:08.965517Z 01E #7 13.28 Unpacking java-common (0.77) ...
+2026-08-03T19:51:08.965519Z 01E #7 13.33 Selecting previously unselected package liblcms2-2:amd64.
+2026-08-03T19:51:08.965519Z 01E #7 13.34 Preparing to unpack .../02-liblcms2-2_2.17-1ubuntu0.2_amd64.deb ...
+2026-08-03T19:51:08.965520Z 01E #7 13.35 Unpacking liblcms2-2:amd64 (2.17-1ubuntu0.2) ...
+2026-08-03T19:51:08.965520Z 01E #7 13.41 Selecting previously unselected package libjpeg-turbo8:amd64.
+2026-08-03T19:51:09.070831Z 01E #7 13.41 Preparing to unpack .../03-libjpeg-turbo8_2.1.5-4ubuntu4_amd64.deb ...
+2026-08-03T19:51:09.070836Z 01E #7 13.42 Unpacking libjpeg-turbo8:amd64 (2.1.5-4ubuntu4) ...
+2026-08-03T19:51:09.070837Z 01E #7 13.46 Selecting previously unselected package libjpeg8:amd64.
+2026-08-03T19:51:09.070838Z 01E #7 13.46 Preparing to unpack .../04-libjpeg8_8c-2ubuntu12_amd64.deb ...
+2026-08-03T19:51:09.070838Z 01E #7 13.47 Unpacking libjpeg8:amd64 (8c-2ubuntu12) ...
+2026-08-03T19:51:09.070839Z 01E #7 13.51 Selecting previously unselected package libnspr4:amd64.
+2026-08-03T19:51:09.239912Z 01E #7 13.52 Preparing to unpack .../05-libnspr4_2%3a4.38.2-1ubuntu1_amd64.deb ...
+2026-08-03T19:51:09.239917Z 01E #7 13.52 Unpacking libnspr4:amd64 (2:4.38.2-1ubuntu1) ...
+2026-08-03T19:51:09.239918Z 01E #7 13.58 Selecting previously unselected package libnss3:amd64.
+2026-08-03T19:51:09.239919Z 01E #7 13.58 Preparing to unpack .../06-libnss3_2%3a3.120-1ubuntu2.1_amd64.deb ...
+2026-08-03T19:51:09.239920Z 01E #7 13.59 Unpacking libnss3:amd64 (2:3.120-1ubuntu2.1) ...
+2026-08-03T19:51:09.239921Z 01E #7 13.68 Selecting previously unselected package libpcsclite1:amd64.
+2026-08-03T19:51:09.469765Z 01E #7 13.69 Preparing to unpack .../07-libpcsclite1_2.4.1-1_amd64.deb ...
+2026-08-03T19:51:09.469770Z 01E #7 13.69 Unpacking libpcsclite1:amd64 (2.4.1-1) ...
+2026-08-03T19:51:09.469772Z 01E #7 13.75 Selecting previously unselected package openjdk-25-jre-headless:amd64.
+2026-08-03T19:51:09.469772Z 01E #7 13.75 Preparing to unpack .../08-openjdk-25-jre-headless_25.0.3+9-2~26.04.2_amd64.deb ...
+2026-08-03T19:51:09.469773Z 01E #7 13.76 Unpacking openjdk-25-jre-headless:amd64 (25.0.3+9-2~26.04.2) ...
+2026-08-03T19:51:11.037818Z 01E #7 15.48 Selecting previously unselected package default-jre-headless.
+2026-08-03T19:51:11.185127Z 01E #7 15.48 Preparing to unpack .../09-default-jre-headless_2%3a1.25-77_amd64.deb ...
+2026-08-03T19:51:11.185131Z 01E #7 15.49 Unpacking default-jre-headless (2:1.25-77) ...
+2026-08-03T19:51:11.185132Z 01E #7 15.53 Selecting previously unselected package libapache-pom-java.
+2026-08-03T19:51:11.185133Z 01E #7 15.53 Preparing to unpack .../10-libapache-pom-java_33-2build1_all.deb ...
+2026-08-03T19:51:11.185134Z 01E #7 15.54 Unpacking libapache-pom-java (33-2build1) ...
+2026-08-03T19:51:11.185134Z 01E #7 15.57 Selecting previously unselected package libasm-java.
+2026-08-03T19:51:11.185135Z 01E #7 15.58 Preparing to unpack .../11-libasm-java_9.9.1-1_all.deb ...
+2026-08-03T19:51:11.185154Z 01E #7 15.58 Unpacking libasm-java (9.9.1-1) ...
+2026-08-03T19:51:11.185155Z 01E #7 15.63 Selecting previously unselected package libatinject-jsr330-api-java.
+2026-08-03T19:51:11.286851Z 01E #7 15.63 Preparing to unpack .../12-libatinject-jsr330-api-java_1.0+ds1-6build1_all.deb ...
+2026-08-03T19:51:11.286857Z 01E #7 15.64 Unpacking libatinject-jsr330-api-java (1.0+ds1-6build1) ...
+2026-08-03T19:51:11.286857Z 01E #7 15.68 Selecting previously unselected package libgeronimo-interceptor-3.0-spec-java.
+2026-08-03T19:51:11.286858Z 01E #7 15.68 Preparing to unpack .../13-libgeronimo-interceptor-3.0-spec-java_1.0.1-5fakesyncbuild1_all.deb ...
+2026-08-03T19:51:11.286859Z 01E #7 15.69 Unpacking libgeronimo-interceptor-3.0-spec-java (1.0.1-5fakesyncbuild1) ...
+2026-08-03T19:51:11.286860Z 01E #7 15.73 Selecting previously unselected package libcdi-api-java.
+2026-08-03T19:51:11.286861Z 01E #7 15.73 Preparing to unpack .../14-libcdi-api-java_1.2-4build1_all.deb ...
+2026-08-03T19:51:11.423950Z 01E #7 15.73 Unpacking libcdi-api-java (1.2-4build1) ...
+2026-08-03T19:51:11.423955Z 01E #7 15.77 Selecting previously unselected package libcommons-cli-java.
+2026-08-03T19:51:11.423956Z 01E #7 15.78 Preparing to unpack .../15-libcommons-cli-java_1.6.0-1_all.deb ...
+2026-08-03T19:51:11.423956Z 01E #7 15.78 Unpacking libcommons-cli-java (1.6.0-1) ...
+2026-08-03T19:51:11.423957Z 01E #7 15.82 Selecting previously unselected package libcommons-parent-java.
+2026-08-03T19:51:11.423958Z 01E #7 15.82 Preparing to unpack .../16-libcommons-parent-java_56-1build1_all.deb ...
+2026-08-03T19:51:11.423958Z 01E #7 15.83 Unpacking libcommons-parent-java (56-1build1) ...
+2026-08-03T19:51:11.423959Z 01E #7 15.87 Selecting previously unselected package libcommons-codec-java.
+2026-08-03T19:51:11.537734Z 01E #7 15.87 Preparing to unpack .../17-libcommons-codec-java_1.18.0-1_all.deb ...
+2026-08-03T19:51:11.537739Z 01E #7 15.88 Unpacking libcommons-codec-java (1.18.0-1) ...
+2026-08-03T19:51:11.537741Z 01E #7 15.92 Selecting previously unselected package libcommons-io-java.
+2026-08-03T19:51:11.537742Z 01E #7 15.92 Preparing to unpack .../18-libcommons-io-java_2.19.0-1_all.deb ...
+2026-08-03T19:51:11.537742Z 01E #7 15.93 Unpacking libcommons-io-java (2.19.0-1) ...
+2026-08-03T19:51:11.537743Z 01E #7 15.98 Selecting previously unselected package libcommons-lang3-java.
+2026-08-03T19:51:11.537744Z 01E #7 15.98 Preparing to unpack .../19-libcommons-lang3-java_3.17.0-2_all.deb ...
+2026-08-03T19:51:11.642780Z 01E #7 15.99 Unpacking libcommons-lang3-java (3.17.0-2) ...
+2026-08-03T19:51:11.642784Z 01E #7 16.04 Selecting previously unselected package libcommons-logging-java.
+2026-08-03T19:51:11.642784Z 01E #7 16.04 Preparing to unpack .../20-libcommons-logging-java_1.3.0-1ubuntu1_all.deb ...
+2026-08-03T19:51:11.642785Z 01E #7 16.04 Unpacking libcommons-logging-java (1.3.0-1ubuntu1) ...
+2026-08-03T19:51:11.642786Z 01E #7 16.09 Selecting previously unselected package libjsr305-java.
+2026-08-03T19:51:11.773062Z 01E #7 16.09 Preparing to unpack .../21-libjsr305-java_0.1~+svn49-12_all.deb ...
+2026-08-03T19:51:11.773067Z 01E #7 16.09 Unpacking libjsr305-java (0.1~+svn49-12) ...
+2026-08-03T19:51:11.773068Z 01E #7 16.14 Selecting previously unselected package libguava-java.
+2026-08-03T19:51:11.773068Z 01E #7 16.14 Preparing to unpack .../22-libguava-java_32.0.1-1build1_all.deb ...
+2026-08-03T19:51:11.773076Z 01E #7 16.15 Unpacking libguava-java (32.0.1-1build1) ...
+2026-08-03T19:51:11.773077Z 01E #7 16.22 Selecting previously unselected package liberror-prone-java.
+2026-08-03T19:51:11.893226Z 01E #7 16.22 Preparing to unpack .../23-liberror-prone-java_2.18.0-1build1_all.deb ...
+2026-08-03T19:51:11.893232Z 01E #7 16.23 Unpacking liberror-prone-java (2.18.0-1build1) ...
+2026-08-03T19:51:11.893233Z 01E #7 16.28 Selecting previously unselected package libgeronimo-annotation-1.3-spec-java.
+2026-08-03T19:51:11.893234Z 01E #7 16.28 Preparing to unpack .../24-libgeronimo-annotation-1.3-spec-java_1.3-1build1_all.deb ...
+2026-08-03T19:51:11.893267Z 01E #7 16.29 Unpacking libgeronimo-annotation-1.3-spec-java (1.3-1build1) ...
+2026-08-03T19:51:11.893268Z 01E #7 16.34 Selecting previously unselected package libaopalliance-java.
+2026-08-03T19:51:11.893269Z 01E #7 16.34 Preparing to unpack .../25-libaopalliance-java_20070526-7_all.deb ...
+2026-08-03T19:51:12.013631Z 01E #7 16.34 Unpacking libaopalliance-java (20070526-7) ...
+2026-08-03T19:51:12.013635Z 01E #7 16.39 Selecting previously unselected package libguice-java.
+2026-08-03T19:51:12.013635Z 01E #7 16.39 Preparing to unpack .../26-libguice-java_5.1.0-1build1_all.deb ...
+2026-08-03T19:51:12.013636Z 01E #7 16.39 Unpacking libguice-java (5.1.0-1build1) ...
+2026-08-03T19:51:12.013636Z 01E #7 16.46 Selecting previously unselected package libhttpcore-java.
+2026-08-03T19:51:12.144543Z 01E #7 16.46 Preparing to unpack .../27-libhttpcore-java_4.4.16-1build1_all.deb ...
+2026-08-03T19:51:12.144550Z 01E #7 16.47 Unpacking libhttpcore-java (4.4.16-1build1) ...
+2026-08-03T19:51:12.144551Z 01E #7 16.52 Selecting previously unselected package libhttpclient-java.
+2026-08-03T19:51:12.144552Z 01E #7 16.52 Preparing to unpack .../28-libhttpclient-java_4.5.14-1build1_all.deb ...
+2026-08-03T19:51:12.144553Z 01E #7 16.53 Unpacking libhttpclient-java (4.5.14-1build1) ...
+2026-08-03T19:51:12.144553Z 01E #7 16.59 Selecting previously unselected package libjansi-java.
+2026-08-03T19:51:12.144554Z 01E #7 16.59 Preparing to unpack .../29-libjansi-java_2.4.2-1_all.deb ...
+2026-08-03T19:51:12.283681Z 01E #7 16.59 Unpacking libjansi-java (2.4.2-1) ...
+2026-08-03T19:51:12.283688Z 01E #7 16.63 Selecting previously unselected package libjsoup-java.
+2026-08-03T19:51:12.283689Z 01E #7 16.63 Preparing to unpack .../30-libjsoup-java_1.15.3-1build1_all.deb ...
+2026-08-03T19:51:12.283690Z 01E #7 16.64 Unpacking libjsoup-java (1.15.3-1build1) ...
+2026-08-03T19:51:12.283691Z 01E #7 16.68 Selecting previously unselected package libmaven-parent-java.
+2026-08-03T19:51:12.283691Z 01E #7 16.68 Preparing to unpack .../31-libmaven-parent-java_43-2build1_all.deb ...
+2026-08-03T19:51:12.283692Z 01E #7 16.69 Unpacking libmaven-parent-java (43-2build1) ...
+2026-08-03T19:51:12.283692Z 01E #7 16.73 Selecting previously unselected package libplexus-utils2-java.
+2026-08-03T19:51:12.384294Z 01E #7 16.73 Preparing to unpack .../32-libplexus-utils2-java_3.4.2-1build1_all.deb ...
+2026-08-03T19:51:12.384299Z 01E #7 16.74 Unpacking libplexus-utils2-java (3.4.2-1build1) ...
+2026-08-03T19:51:12.384300Z 01E #7 16.78 Selecting previously unselected package libwagon-provider-api-java.
+2026-08-03T19:51:12.384300Z 01E #7 16.78 Preparing to unpack .../33-libwagon-provider-api-java_3.5.3-2_all.deb ...
+2026-08-03T19:51:12.384301Z 01E #7 16.79 Unpacking libwagon-provider-api-java (3.5.3-2) ...
+2026-08-03T19:51:12.384302Z 01E #7 16.83 Selecting previously unselected package libmaven-resolver-java.
+2026-08-03T19:51:12.384302Z 01E #7 16.83 Preparing to unpack .../34-libmaven-resolver-java_1.9.25-1_all.deb ...
+2026-08-03T19:51:12.504448Z 01E #7 16.83 Unpacking libmaven-resolver-java (1.9.25-1) ...
+2026-08-03T19:51:12.504452Z 01E #7 16.89 Selecting previously unselected package libslf4j-java.
+2026-08-03T19:51:12.504453Z 01E #7 16.89 Preparing to unpack .../35-libslf4j-java_1.7.32-2_all.deb ...
+2026-08-03T19:51:12.504453Z 01E #7 16.90 Unpacking libslf4j-java (1.7.32-2) ...
+2026-08-03T19:51:12.504454Z 01E #7 16.95 Selecting previously unselected package libmaven-shared-utils-java.
+2026-08-03T19:51:12.610108Z 01E #7 16.95 Preparing to unpack .../36-libmaven-shared-utils-java_3.4.2-1build1_all.deb ...
+2026-08-03T19:51:12.610114Z 01E #7 16.96 Unpacking libmaven-shared-utils-java (3.4.2-1build1) ...
+2026-08-03T19:51:12.610114Z 01E #7 17.00 Selecting previously unselected package libplexus-cipher-java.
+2026-08-03T19:51:12.610115Z 01E #7 17.00 Preparing to unpack .../37-libplexus-cipher-java_2.0-1build1_all.deb ...
+2026-08-03T19:51:12.610116Z 01E #7 17.01 Unpacking libplexus-cipher-java (2.0-1build1) ...
+2026-08-03T19:51:12.610135Z 01E #7 17.05 Selecting previously unselected package libplexus-classworlds-java.
+2026-08-03T19:51:12.716210Z 01E #7 17.06 Preparing to unpack .../38-libplexus-classworlds-java_2.7.0-1build1_all.deb ...
+2026-08-03T19:51:12.716214Z 01E #7 17.06 Unpacking libplexus-classworlds-java (2.7.0-1build1) ...
+2026-08-03T19:51:12.716215Z 01E #7 17.10 Selecting previously unselected package libplexus-component-annotations-java.
+2026-08-03T19:51:12.716216Z 01E #7 17.10 Preparing to unpack .../39-libplexus-component-annotations-java_2.1.1-1build1_all.deb ...
+2026-08-03T19:51:12.716216Z 01E #7 17.11 Unpacking libplexus-component-annotations-java (2.1.1-1build1) ...
+2026-08-03T19:51:12.716217Z 01E #7 17.16 Selecting previously unselected package libplexus-interpolation-java.
+2026-08-03T19:51:12.716218Z 01E #7 17.16 Preparing to unpack .../40-libplexus-interpolation-java_1.27-1build1_all.deb ...
+2026-08-03T19:51:12.840746Z 01E #7 17.17 Unpacking libplexus-interpolation-java (1.27-1build1) ...
+2026-08-03T19:51:12.840754Z 01E #7 17.20 Selecting previously unselected package libplexus-sec-dispatcher-java.
+2026-08-03T19:51:12.840755Z 01E #7 17.21 Preparing to unpack .../41-libplexus-sec-dispatcher-java_2.0-3build1_all.deb ...
+2026-08-03T19:51:12.840757Z 01E #7 17.21 Unpacking libplexus-sec-dispatcher-java (2.0-3build1) ...
+2026-08-03T19:51:12.840758Z 01E #7 17.24 Selecting previously unselected package libsisu-inject-java.
+2026-08-03T19:51:12.840759Z 01E #7 17.24 Preparing to unpack .../42-libsisu-inject-java_0.3.5-1build1_all.deb ...
+2026-08-03T19:51:12.840760Z 01E #7 17.24 Unpacking libsisu-inject-java (0.3.5-1build1) ...
+2026-08-03T19:51:12.840761Z 01E #7 17.28 Selecting previously unselected package libsisu-plexus-java.
+2026-08-03T19:51:12.970541Z 01E #7 17.29 Preparing to unpack .../43-libsisu-plexus-java_0.3.5-1build1_all.deb ...
+2026-08-03T19:51:12.970551Z 01E #7 17.29 Unpacking libsisu-plexus-java (0.3.5-1build1) ...
+2026-08-03T19:51:12.970552Z 01E #7 17.33 Selecting previously unselected package libmaven3-core-java.
+2026-08-03T19:51:12.970553Z 01E #7 17.33 Preparing to unpack .../44-libmaven3-core-java_3.9.12-1_all.deb ...
+2026-08-03T19:51:12.970554Z 01E #7 17.34 Unpacking libmaven3-core-java (3.9.12-1) ...
+2026-08-03T19:51:12.970554Z 01E #7 17.41 Selecting previously unselected package libwagon-file-java.
+2026-08-03T19:51:13.075333Z 01E #7 17.42 Preparing to unpack .../45-libwagon-file-java_3.5.3-2_all.deb ...
+2026-08-03T19:51:13.075368Z 01E #7 17.42 Unpacking libwagon-file-java (3.5.3-2) ...
+2026-08-03T19:51:13.075369Z 01E #7 17.46 Selecting previously unselected package libwagon-http-java.
+2026-08-03T19:51:13.075370Z 01E #7 17.46 Preparing to unpack .../46-libwagon-http-java_3.5.3-2_all.deb ...
+2026-08-03T19:51:13.075370Z 01E #7 17.47 Unpacking libwagon-http-java (3.5.3-2) ...
+2026-08-03T19:51:13.075371Z 01E #7 17.52 Selecting previously unselected package maven.
+2026-08-03T19:51:13.183967Z 01E #7 17.52 Preparing to unpack .../47-maven_3.9.12-1_all.deb ...
+2026-08-03T19:51:13.183971Z 01E #7 17.53 Unpacking maven (3.9.12-1) ...
+2026-08-03T19:51:13.183973Z 01E #7 17.59 Setting up liblcms2-2:amd64 (2.17-1ubuntu0.2) ...
+2026-08-03T19:51:13.183977Z 01E #7 17.61 Setting up libslf4j-java (1.7.32-2) ...
+2026-08-03T19:51:13.183977Z 01E #7 17.63 Setting up libplexus-utils2-java (3.4.2-1build1) ...
+2026-08-03T19:51:13.294812Z 01E #7 17.65 Setting up libplexus-classworlds-java (2.7.0-1build1) ...
+2026-08-03T19:51:13.294821Z 01E #7 17.66 Setting up libjsr305-java (0.1~+svn49-12) ...
+2026-08-03T19:51:13.294822Z 01E #7 17.68 Setting up java-common (0.77) ...
+2026-08-03T19:51:13.294823Z 01E #7 17.71 Setting up libaopalliance-java (20070526-7) ...
+2026-08-03T19:51:13.294823Z 01E #7 17.73 Setting up libcommons-cli-java (1.6.0-1) ...
+2026-08-03T19:51:13.294824Z 01E #7 17.74 Setting up libasm-java (9.9.1-1) ...
+2026-08-03T19:51:13.396777Z 01E #7 17.75 Setting up libplexus-component-annotations-java (2.1.1-1build1) ...
+2026-08-03T19:51:13.396780Z 01E #7 17.76 Setting up libgeronimo-annotation-1.3-spec-java (1.3-1build1) ...
+2026-08-03T19:51:13.396807Z 01E #7 17.77 Setting up libgeronimo-interceptor-3.0-spec-java (1.0.1-5fakesyncbuild1) ...
+2026-08-03T19:51:13.396808Z 01E #7 17.78 Setting up libnspr4:amd64 (2:4.38.2-1ubuntu1) ...
+2026-08-03T19:51:13.396808Z 01E #7 17.79 Setting up libjansi-java (2.4.2-1) ...
+2026-08-03T19:51:13.396809Z 01E #7 17.80 Setting up libapache-pom-java (33-2build1) ...
+2026-08-03T19:51:13.396810Z 01E #7 17.81 Setting up libatinject-jsr330-api-java (1.0+ds1-6build1) ...
+2026-08-03T19:51:13.396810Z 01E #7 17.83 Setting up libplexus-interpolation-java (1.27-1build1) ...
+2026-08-03T19:51:13.396811Z 01E #7 17.84 Setting up libpcsclite1:amd64 (2.4.1-1) ...
+2026-08-03T19:51:13.500158Z 01E #7 17.85 Setting up libjpeg-turbo8:amd64 (2.1.5-4ubuntu4) ...
+2026-08-03T19:51:13.500162Z 01E #7 17.87 Setting up libjsoup-java (1.15.3-1build1) ...
+2026-08-03T19:51:13.500162Z 01E #7 17.88 Setting up libhttpcore-java (4.4.16-1build1) ...
+2026-08-03T19:51:13.500163Z 01E #7 17.89 Setting up ca-certificates-java (20260311) ...
+2026-08-03T19:51:13.500163Z 01E #7 17.92 No JRE found. Skipping Java certificates setup.
+2026-08-03T19:51:13.500164Z 01E #7 17.93 Setting up libcdi-api-java (1.2-4build1) ...
+2026-08-03T19:51:13.500164Z 01E #7 17.94 Setting up libjpeg8:amd64 (8c-2ubuntu12) ...
+2026-08-03T19:51:13.605235Z 01E #7 17.96 Setting up libwagon-provider-api-java (3.5.3-2) ...
+2026-08-03T19:51:13.605238Z 01E #7 17.97 Setting up libmaven-parent-java (43-2build1) ...
+2026-08-03T19:51:13.605239Z 01E #7 17.99 Setting up libcommons-parent-java (56-1build1) ...
+2026-08-03T19:51:13.605239Z 01E #7 18.00 Setting up libcommons-logging-java (1.3.0-1ubuntu1) ...
+2026-08-03T19:51:13.605240Z 01E #7 18.02 Setting up libsisu-inject-java (0.3.5-1build1) ...
+2026-08-03T19:51:13.605241Z 01E #7 18.03 Setting up libnss3:amd64 (2:3.120-1ubuntu2.1) ...
+2026-08-03T19:51:13.605241Z 01E #7 18.05 Setting up libplexus-cipher-java (2.0-1build1) ...
+2026-08-03T19:51:13.710957Z 01E #7 18.06 Setting up libsisu-plexus-java (0.3.5-1build1) ...
+2026-08-03T19:51:13.710969Z 01E #7 18.07 Setting up libcommons-lang3-java (3.17.0-2) ...
+2026-08-03T19:51:13.710969Z 01E #7 18.10 Setting up libplexus-sec-dispatcher-java (2.0-3build1) ...
+2026-08-03T19:51:13.710970Z 01E #7 18.11 Setting up libwagon-file-java (3.5.3-2) ...
+2026-08-03T19:51:13.710971Z 01E #7 18.12 Setting up libcommons-codec-java (1.18.0-1) ...
+2026-08-03T19:51:13.710971Z 01E #7 18.14 Setting up libcommons-io-java (2.19.0-1) ...
+2026-08-03T19:51:13.710972Z 01E #7 18.15 Setting up openjdk-25-jre-headless:amd64 (25.0.3+9-2~26.04.2) ...
+2026-08-03T19:51:13.851407Z 01E #7 18.29 update-alternatives: using /usr/lib/jvm/java-25-openjdk-amd64/bin/java to provide /usr/bin/java (java) in auto mode
+2026-08-03T19:51:13.953212Z 01E #7 18.30 update-alternatives: using /usr/lib/jvm/java-25-openjdk-amd64/bin/jpackage to provide /usr/bin/jpackage (jpackage) in auto mode
+2026-08-03T19:51:13.953216Z 01E #7 18.31 update-alternatives: using /usr/lib/jvm/java-25-openjdk-amd64/bin/keytool to provide /usr/bin/keytool (keytool) in auto mode
+2026-08-03T19:51:13.953217Z 01E #7 18.31 update-alternatives: using /usr/lib/jvm/java-25-openjdk-amd64/bin/rmiregistry to provide /usr/bin/rmiregistry (rmiregistry) in auto mode
+2026-08-03T19:51:13.953218Z 01E #7 18.32 update-alternatives: using /usr/lib/jvm/java-25-openjdk-amd64/lib/jexec to provide /usr/bin/jexec (jexec) in auto mode
+2026-08-03T19:51:13.953218Z 01E #7 18.35 Setting up libmaven-resolver-java (1.9.25-1) ...
+2026-08-03T19:51:13.953219Z 01E #7 18.37 Setting up libhttpclient-java (4.5.14-1build1) ...
+2026-08-03T19:51:13.953220Z 01E #7 18.38 Setting up libwagon-http-java (3.5.3-2) ...
+2026-08-03T19:51:13.953220Z 01E #7 18.40 Setting up libmaven-shared-utils-java (3.4.2-1build1) ...
+2026-08-03T19:51:14.198227Z 01E #7 18.41 Setting up libguava-java (32.0.1-1build1) ...
+2026-08-03T19:51:14.198235Z 01E #7 18.42 Setting up liberror-prone-java (2.18.0-1build1) ...
+2026-08-03T19:51:14.198236Z 01E #7 18.44 Setting up libguice-java (5.1.0-1build1) ...
+2026-08-03T19:51:14.198260Z 01E #7 18.45 Setting up libmaven3-core-java (3.9.12-1) ...
+2026-08-03T19:51:14.198261Z 01E #7 18.46 Processing triggers for libc-bin (2.43-2ubuntu2) ...
+2026-08-03T19:51:14.198262Z 01E #7 18.49 Processing triggers for ca-certificates-java (20260311) ...
+2026-08-03T19:51:14.778268Z 01E #7 19.22 Adding debian:ACCVRAIZ1.pem
+2026-08-03T19:51:14.881730Z 01E #7 19.23 Adding debian:AC_RAIZ_FNMT-RCM.pem
+2026-08-03T19:51:14.881735Z 01E #7 19.25 Adding debian:AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.pem
+2026-08-03T19:51:14.881736Z 01E #7 19.25 Adding debian:Actalis_Authentication_Root_CA.pem
+2026-08-03T19:51:14.881737Z 01E #7 19.26 Adding debian:Amazon_Root_CA_1.pem
+2026-08-03T19:51:14.881738Z 01E #7 19.26 Adding debian:Amazon_Root_CA_2.pem
+2026-08-03T19:51:14.881738Z 01E #7 19.27 Adding debian:Amazon_Root_CA_3.pem
+2026-08-03T19:51:14.881739Z 01E #7 19.27 Adding debian:Amazon_Root_CA_4.pem
+2026-08-03T19:51:14.881739Z 01E #7 19.27 Adding debian:ANF_Secure_Server_Root_CA.pem
+2026-08-03T19:51:14.881740Z 01E #7 19.27 Adding debian:Atos_TrustedRoot_2011.pem
+2026-08-03T19:51:14.881740Z 01E #7 19.28 Adding debian:Atos_TrustedRoot_Root_CA_ECC_TLS_2021.pem
+2026-08-03T19:51:14.881741Z 01E #7 19.28 Adding debian:Atos_TrustedRoot_Root_CA_RSA_TLS_2021.pem
+2026-08-03T19:51:14.881741Z 01E #7 19.28 Adding debian:Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem
+2026-08-03T19:51:14.881742Z 01E #7 19.29 Adding debian:BJCA_Global_Root_CA1.pem
+2026-08-03T19:51:14.881742Z 01E #7 19.29 Adding debian:BJCA_Global_Root_CA2.pem
+2026-08-03T19:51:14.881743Z 01E #7 19.29 Adding debian:Buypass_Class_2_Root_CA.pem
+2026-08-03T19:51:14.881743Z 01E #7 19.30 Adding debian:Buypass_Class_3_Root_CA.pem
+2026-08-03T19:51:14.881744Z 01E #7 19.30 Adding debian:CA_Disig_Root_R2.pem
+2026-08-03T19:51:14.881744Z 01E #7 19.30 Adding debian:Certainly_Root_E1.pem
+2026-08-03T19:51:14.881745Z 01E #7 19.31 Adding debian:Certainly_Root_R1.pem
+2026-08-03T19:51:14.881745Z 01E #7 19.31 Adding debian:Certigna_Root_CA.pem
+2026-08-03T19:51:14.881746Z 01E #7 19.31 Adding debian:certSIGN_Root_CA_G2.pem
+2026-08-03T19:51:14.881746Z 01E #7 19.32 Adding debian:Certum_EC-384_CA.pem
+2026-08-03T19:51:14.881746Z 01E #7 19.32 Adding debian:Certum_Trusted_Network_CA_2.pem
+2026-08-03T19:51:14.881747Z 01E #7 19.32 Adding debian:Certum_Trusted_Network_CA.pem
+2026-08-03T19:51:14.983512Z 01E #7 19.33 Adding debian:Certum_Trusted_Root_CA.pem
+2026-08-03T19:51:14.983518Z 01E #7 19.33 Adding debian:CFCA_EV_ROOT.pem
+2026-08-03T19:51:14.983518Z 01E #7 19.33 Adding debian:COMODO_ECC_Certification_Authority.pem
+2026-08-03T19:51:14.983519Z 01E #7 19.34 Adding debian:COMODO_RSA_Certification_Authority.pem
+2026-08-03T19:51:14.983520Z 01E #7 19.34 Adding debian:DigiCert_Assured_ID_Root_G2.pem
+2026-08-03T19:51:14.983520Z 01E #7 19.34 Adding debian:DigiCert_Assured_ID_Root_G3.pem
+2026-08-03T19:51:14.983521Z 01E #7 19.34 Adding debian:DigiCert_Global_Root_G2.pem
+2026-08-03T19:51:14.983521Z 01E #7 19.35 Adding debian:DigiCert_Global_Root_G3.pem
+2026-08-03T19:51:14.983522Z 01E #7 19.35 Adding debian:DigiCert_TLS_ECC_P384_Root_G5.pem
+2026-08-03T19:51:14.983522Z 01E #7 19.35 Adding debian:DigiCert_TLS_RSA4096_Root_G5.pem
+2026-08-03T19:51:14.983522Z 01E #7 19.36 Adding debian:DigiCert_Trusted_Root_G4.pem
+2026-08-03T19:51:14.983523Z 01E #7 19.36 Adding debian:D-TRUST_BR_Root_CA_1_2020.pem
+2026-08-03T19:51:14.983523Z 01E #7 19.36 Adding debian:D-TRUST_BR_Root_CA_2_2023.pem
+2026-08-03T19:51:14.983524Z 01E #7 19.37 Adding debian:D-TRUST_EV_Root_CA_1_2020.pem
+2026-08-03T19:51:14.983524Z 01E #7 19.37 Adding debian:D-TRUST_EV_Root_CA_2_2023.pem
+2026-08-03T19:51:14.983525Z 01E #7 19.37 Adding debian:D-TRUST_Root_Class_3_CA_2_2009.pem
+2026-08-03T19:51:14.983525Z 01E #7 19.38 Adding debian:D-TRUST_Root_Class_3_CA_2_EV_2009.pem
+2026-08-03T19:51:14.983526Z 01E #7 19.38 Adding debian:emSign_ECC_Root_CA_-_C3.pem
+2026-08-03T19:51:14.983526Z 01E #7 19.38 Adding debian:emSign_ECC_Root_CA_-_G3.pem
+2026-08-03T19:51:14.983527Z 01E #7 19.39 Adding debian:emSign_Root_CA_-_C1.pem
+2026-08-03T19:51:14.983550Z 01E #7 19.39 Adding debian:emSign_Root_CA_-_G1.pem
+2026-08-03T19:51:14.983550Z 01E #7 19.40 Adding debian:Entrust_Root_Certification_Authority.pem
+2026-08-03T19:51:14.983551Z 01E #7 19.40 Adding debian:ePKI_Root_Certification_Authority.pem
+2026-08-03T19:51:14.983551Z 01E #7 19.40 Adding debian:e-Szigno_Root_CA_2017.pem
+2026-08-03T19:51:14.983552Z 01E #7 19.41 Adding debian:e-Szigno_TLS_Root_CA_2023.pem
+2026-08-03T19:51:14.983552Z 01E #7 19.41 Adding debian:GDCA_TrustAUTH_R5_ROOT.pem
+2026-08-03T19:51:14.983553Z 01E #7 19.41 Adding debian:GlobalSign_ECC_Root_CA_-_R4.pem
+2026-08-03T19:51:14.983553Z 01E #7 19.41 Adding debian:GlobalSign_ECC_Root_CA_-_R5.pem
+2026-08-03T19:51:14.983554Z 01E #7 19.42 Adding debian:GlobalSign_Root_CA_-_R3.pem
+2026-08-03T19:51:14.983554Z 01E #7 19.42 Adding debian:GlobalSign_Root_CA_-_R6.pem
+2026-08-03T19:51:14.983555Z 01E #7 19.42 Adding debian:GlobalSign_Root_E46.pem
+2026-08-03T19:51:14.983555Z 01E #7 19.43 Adding debian:GlobalSign_Root_R46.pem
+2026-08-03T19:51:15.085346Z 01E #7 19.43 Adding debian:Go_Daddy_Root_Certificate_Authority_-_G2.pem
+2026-08-03T19:51:15.085350Z 01E #7 19.43 Adding debian:GTS_Root_R1.pem
+2026-08-03T19:51:15.085350Z 01E #7 19.43 Adding debian:GTS_Root_R3.pem
+2026-08-03T19:51:15.085351Z 01E #7 19.44 Adding debian:GTS_Root_R4.pem
+2026-08-03T19:51:15.085351Z 01E #7 19.44 Adding debian:HARICA_TLS_ECC_Root_CA_2021.pem
+2026-08-03T19:51:15.085352Z 01E #7 19.44 Adding debian:HARICA_TLS_RSA_Root_CA_2021.pem
+2026-08-03T19:51:15.085353Z 01E #7 19.44 Adding debian:Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.pem
+2026-08-03T19:51:15.085353Z 01E #7 19.45 Adding debian:Hellenic_Academic_and_Research_Institutions_RootCA_2015.pem
+2026-08-03T19:51:15.085354Z 01E #7 19.45 Adding debian:HiPKI_Root_CA_-_G1.pem
+2026-08-03T19:51:15.085354Z 01E #7 19.45 Adding debian:Hongkong_Post_Root_CA_3.pem
+2026-08-03T19:51:15.085355Z 01E #7 19.46 Adding debian:IdenTrust_Commercial_Root_CA_1.pem
+2026-08-03T19:51:15.085355Z 01E #7 19.46 Adding debian:IdenTrust_Public_Sector_Root_CA_1.pem
+2026-08-03T19:51:15.085356Z 01E #7 19.46 Adding debian:ISRG_Root_X1.pem
+2026-08-03T19:51:15.085356Z 01E #7 19.47 Adding debian:ISRG_Root_X2.pem
+2026-08-03T19:51:15.085357Z 01E #7 19.47 Adding debian:Izenpe.com.pem
+2026-08-03T19:51:15.085357Z 01E #7 19.47 Adding debian:Microsec_e-Szigno_Root_CA_2009.pem
+2026-08-03T19:51:15.085358Z 01E #7 19.48 Adding debian:Microsoft_ECC_Root_Certificate_Authority_2017.pem
+2026-08-03T19:51:15.085358Z 01E #7 19.49 Adding debian:Microsoft_RSA_Root_Certificate_Authority_2017.pem
+2026-08-03T19:51:15.085359Z 01E #7 19.50 Adding debian:NAVER_Global_Root_Certification_Authority.pem
+2026-08-03T19:51:15.085359Z 01E #7 19.51 Adding debian:NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem
+2026-08-03T19:51:15.085360Z 01E #7 19.51 Adding debian:OISTE_Server_Root_ECC_G1.pem
+2026-08-03T19:51:15.085360Z 01E #7 19.51 Adding debian:OISTE_Server_Root_RSA_G1.pem
+2026-08-03T19:51:15.085361Z 01E #7 19.51 Adding debian:OISTE_WISeKey_Global_Root_GB_CA.pem
+2026-08-03T19:51:15.085361Z 01E #7 19.52 Adding debian:OISTE_WISeKey_Global_Root_GC_CA.pem
+2026-08-03T19:51:15.085362Z 01E #7 19.52 Adding debian:QuoVadis_Root_CA_1_G3.pem
+2026-08-03T19:51:15.085362Z 01E #7 19.52 Adding debian:QuoVadis_Root_CA_2_G3.pem
+2026-08-03T19:51:15.085363Z 01E #7 19.53 Adding debian:QuoVadis_Root_CA_3_G3.pem
+2026-08-03T19:51:15.189514Z 01E #7 19.53 Adding debian:Sectigo_Public_Server_Authentication_Root_E46.pem
+2026-08-03T19:51:15.189520Z 01E #7 19.53 Adding debian:Sectigo_Public_Server_Authentication_Root_R46.pem
+2026-08-03T19:51:15.189522Z 01E #7 19.54 Adding debian:SecureSign_Root_CA12.pem
+2026-08-03T19:51:15.189523Z 01E #7 19.54 Adding debian:SecureSign_Root_CA14.pem
+2026-08-03T19:51:15.189523Z 01E #7 19.54 Adding debian:SecureSign_Root_CA15.pem
+2026-08-03T19:51:15.189524Z 01E #7 19.54 Adding debian:Security_Communication_ECC_RootCA1.pem
+2026-08-03T19:51:15.189525Z 01E #7 19.54 Adding debian:Security_Communication_RootCA2.pem
+2026-08-03T19:51:15.189547Z 01E #7 19.55 Adding debian:SSL.com_EV_Root_Certification_Authority_ECC.pem
+2026-08-03T19:51:15.189548Z 01E #7 19.55 Adding debian:SSL.com_EV_Root_Certification_Authority_RSA_R2.pem
+2026-08-03T19:51:15.189549Z 01E #7 19.55 Adding debian:SSL.com_Root_Certification_Authority_ECC.pem
+2026-08-03T19:51:15.189550Z 01E #7 19.56 Adding debian:SSL.com_Root_Certification_Authority_RSA.pem
+2026-08-03T19:51:15.189551Z 01E #7 19.56 Adding debian:SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-08-03T19:51:15.189552Z 01E #7 19.56 Adding debian:SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-08-03T19:51:15.189553Z 01E #7 19.56 Adding debian:Starfield_Root_Certificate_Authority_-_G2.pem
+2026-08-03T19:51:15.189554Z 01E #7 19.57 Adding debian:Starfield_Services_Root_Certificate_Authority_-_G2.pem
+2026-08-03T19:51:15.189555Z 01E #7 19.57 Adding debian:SwissSign_RSA_TLS_Root_CA_2022_-_1.pem
+2026-08-03T19:51:15.189556Z 01E #7 19.58 Adding debian:SZAFIR_ROOT_CA2.pem
+2026-08-03T19:51:15.189557Z 01E #7 19.58 Adding debian:Telekom_Security_TLS_ECC_Root_2020.pem
+2026-08-03T19:51:15.189558Z 01E #7 19.58 Adding debian:Telekom_Security_TLS_RSA_Root_2023.pem
+2026-08-03T19:51:15.189559Z 01E #7 19.58 Adding debian:Telia_Root_CA_v2.pem
+2026-08-03T19:51:15.189560Z 01E #7 19.59 Adding debian:TrustAsia_Global_Root_CA_G3.pem
+2026-08-03T19:51:15.189561Z 01E #7 19.59 Adding debian:TrustAsia_Global_Root_CA_G4.pem
+2026-08-03T19:51:15.189562Z 01E #7 19.59 Adding debian:TrustAsia_TLS_ECC_Root_CA.pem
+2026-08-03T19:51:15.189562Z 01E #7 19.59 Adding debian:TrustAsia_TLS_RSA_Root_CA.pem
+2026-08-03T19:51:15.189563Z 01E #7 19.60 Adding debian:T-TeleSec_GlobalRoot_Class_2.pem
+2026-08-03T19:51:15.189564Z 01E #7 19.60 Adding debian:T-TeleSec_GlobalRoot_Class_3.pem
+2026-08-03T19:51:15.189565Z 01E #7 19.60 Adding debian:TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.pem
+2026-08-03T19:51:15.189566Z 01E #7 19.61 Adding debian:TunTrust_Root_CA.pem
+2026-08-03T19:51:15.189567Z 01E #7 19.61 Adding debian:TWCA_CYBER_Root_CA.pem
+2026-08-03T19:51:15.189568Z 01E #7 19.61 Adding debian:TWCA_Global_Root_CA.pem
+2026-08-03T19:51:15.189569Z 01E #7 19.62 Adding debian:TWCA_Root_Certification_Authority.pem
+2026-08-03T19:51:15.189570Z 01E #7 19.62 Adding debian:UCA_Extended_Validation_Root.pem
+2026-08-03T19:51:15.189571Z 01E #7 19.62 Adding debian:UCA_Global_G2_Root.pem
+2026-08-03T19:51:15.189572Z 01E #7 19.63 Adding debian:USERTrust_ECC_Certification_Authority.pem
+2026-08-03T19:51:15.189573Z 01E #7 19.63 Adding debian:USERTrust_RSA_Certification_Authority.pem
+2026-08-03T19:51:15.310216Z 01E #7 19.63 Adding debian:vTrus_ECC_Root_CA.pem
+2026-08-03T19:51:15.310221Z 01E #7 19.64 Adding debian:vTrus_Root_CA.pem
+2026-08-03T19:51:15.310222Z 01E #7 19.69 done.
+2026-08-03T19:51:15.310222Z 01E #7 19.70 Setting up default-jre-headless (2:1.25-77) ...
+2026-08-03T19:51:15.310223Z 01E #7 19.72 Setting up maven (3.9.12-1) ...
+2026-08-03T19:51:15.310224Z 01E #7 19.75 update-alternatives: using /usr/share/maven/bin/mvn to provide /usr/bin/mvn (mvn) in auto mode
+2026-08-03T19:51:17.021012Z 01E #7 DONE 21.5s
+2026-08-03T19:51:17.151432Z 01E 
+2026-08-03T19:51:17.151437Z 01E #8 [build 3/6] WORKDIR /build
+2026-08-03T19:51:17.151438Z 01E #8 DONE 0.0s
+2026-08-03T19:51:17.151438Z 01E 
+2026-08-03T19:51:17.151439Z 01E #9 [build 4/6] COPY pom.xml .
+2026-08-03T19:51:17.151439Z 01E #9 DONE 0.0s
+2026-08-03T19:51:17.151439Z 01E 
+2026-08-03T19:51:17.151440Z 01E #10 [build 5/6] COPY src ./src
+2026-08-03T19:51:17.151440Z 01E #10 DONE 0.0s
+2026-08-03T19:51:17.305215Z 01E 
+2026-08-03T19:51:17.305219Z 01E #11 [build 6/6] RUN mvn -B package
+2026-08-03T19:51:19.740429Z 01E #11 2.587 [INFO] Scanning for projects...
+2026-08-03T19:51:19.942882Z 01E #11 2.789 [INFO] 
+2026-08-03T19:51:20.107954Z 01E #11 2.790 [INFO] -------------------< com.example:ci-triage-fixtures >-------------------
+2026-08-03T19:51:20.107959Z 01E #11 2.791 [INFO] Building ci-triage-fixtures 1.0.0
+2026-08-03T19:51:20.107960Z 01E #11 2.792 [INFO]   from pom.xml
+2026-08-03T19:51:20.107960Z 01E #11 2.803 [INFO] --------------------------------[ jar ]---------------------------------
+2026-08-03T19:51:20.415106Z 01E #11 3.261 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.3.1/maven-resources-plugin-3.3.1.pom
+2026-08-03T19:51:21.188754Z 01E #11 4.035 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.3.1/maven-resources-plugin-3.3.1.pom (8.2 kB at 10 kB/s)
+2026-08-03T19:51:21.325663Z 01E #11 4.096 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/39/maven-plugins-39.pom
+2026-08-03T19:51:21.325665Z 01E #11 4.172 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/39/maven-plugins-39.pom (8.1 kB at 106 kB/s)
+2026-08-03T19:51:21.457362Z 01E #11 4.186 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/39/maven-parent-39.pom
+2026-08-03T19:51:21.457364Z 01E #11 4.267 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/39/maven-parent-39.pom (48 kB at 592 kB/s)
+2026-08-03T19:51:21.457365Z 01E #11 4.303 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/29/apache-29.pom
+2026-08-03T19:51:21.579447Z 01E #11 4.376 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/29/apache-29.pom (21 kB at 284 kB/s)
+2026-08-03T19:51:21.579449Z 01E #11 4.425 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.3.1/maven-resources-plugin-3.3.1.jar
+2026-08-03T19:51:21.725160Z 01E #11 4.515 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.3.1/maven-resources-plugin-3.3.1.jar (31 kB at 344 kB/s)
+2026-08-03T19:51:21.725162Z 01E #11 4.571 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.13.0/maven-compiler-plugin-3.13.0.pom
+2026-08-03T19:51:21.885713Z 01E #11 4.641 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.13.0/maven-compiler-plugin-3.13.0.pom (10 kB at 149 kB/s)
+2026-08-03T19:51:21.885716Z 01E #11 4.666 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/41/maven-plugins-41.pom
+2026-08-03T19:51:21.885718Z 01E #11 4.732 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/41/maven-plugins-41.pom (7.4 kB at 110 kB/s)
+2026-08-03T19:51:21.986000Z 01E #11 4.741 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/41/maven-parent-41.pom
+2026-08-03T19:51:21.986005Z 01E #11 4.810 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/41/maven-parent-41.pom (50 kB at 723 kB/s)
+2026-08-03T19:51:21.986006Z 01E #11 4.829 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/31/apache-31.pom
+2026-08-03T19:51:22.094275Z 01E #11 4.904 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/31/apache-31.pom (24 kB at 314 kB/s)
+2026-08-03T19:51:22.094281Z 01E #11 4.940 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.13.0/maven-compiler-plugin-3.13.0.jar
+2026-08-03T19:51:22.202528Z 01E #11 5.021 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/3.13.0/maven-compiler-plugin-3.13.0.jar (83 kB at 1.0 MB/s)
+2026-08-03T19:51:22.202530Z 01E #11 5.048 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/2.17/maven-surefire-plugin-2.17.pom
+2026-08-03T19:51:22.358040Z 01E #11 5.121 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/2.17/maven-surefire-plugin-2.17.pom (5.0 kB at 69 kB/s)
+2026-08-03T19:51:22.358067Z 01E #11 5.128 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire/2.17/surefire-2.17.pom
+2026-08-03T19:51:22.358068Z 01E #11 5.204 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire/2.17/surefire-2.17.pom (17 kB at 228 kB/s)
+2026-08-03T19:51:22.458190Z 01E #11 5.218 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/23/maven-parent-23.pom
+2026-08-03T19:51:22.458191Z 01E #11 5.293 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/23/maven-parent-23.pom (33 kB at 429 kB/s)
+2026-08-03T19:51:22.458192Z 01E #11 5.304 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/13/apache-13.pom
+2026-08-03T19:51:22.629060Z 01E #11 5.371 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/13/apache-13.pom (14 kB at 209 kB/s)
+2026-08-03T19:51:22.629062Z 01E #11 5.396 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/2.17/maven-surefire-plugin-2.17.jar
+2026-08-03T19:51:22.629063Z 01E #11 5.475 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-plugin/2.17/maven-surefire-plugin-2.17.jar (34 kB at 433 kB/s)
+2026-08-03T19:51:22.755932Z 01E #11 5.517 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.4.2/maven-jar-plugin-3.4.2.pom
+2026-08-03T19:51:22.755934Z 01E #11 5.602 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.4.2/maven-jar-plugin-3.4.2.pom (7.7 kB at 90 kB/s)
+2026-08-03T19:51:22.926329Z 01E #11 5.629 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/42/maven-plugins-42.pom
+2026-08-03T19:51:22.926330Z 01E #11 5.690 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/42/maven-plugins-42.pom (7.7 kB at 126 kB/s)
+2026-08-03T19:51:22.926331Z 01E #11 5.698 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/42/maven-parent-42.pom
+2026-08-03T19:51:22.926332Z 01E #11 5.772 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/42/maven-parent-42.pom (50 kB at 682 kB/s)
+2026-08-03T19:51:23.032674Z 01E #11 5.814 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/32/apache-32.pom
+2026-08-03T19:51:23.032676Z 01E #11 5.879 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/32/apache-32.pom (24 kB at 372 kB/s)
+2026-08-03T19:51:23.182421Z 01E #11 5.895 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.2/junit-bom-5.10.2.pom
+2026-08-03T19:51:23.182427Z 01E #11 5.954 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.2/junit-bom-5.10.2.pom (5.6 kB at 96 kB/s)
+2026-08-03T19:51:23.182428Z 01E #11 5.962 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.4.2/maven-jar-plugin-3.4.2.jar
+2026-08-03T19:51:23.182429Z 01E #11 6.027 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.4.2/maven-jar-plugin-3.4.2.jar (34 kB at 524 kB/s)
+2026-08-03T19:51:23.290349Z 01E #11 6.071 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.pom
+2026-08-03T19:51:23.290351Z 01E #11 6.136 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.pom (31 kB at 474 kB/s)
+2026-08-03T19:51:23.401493Z 01E #11 6.149 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/73/commons-parent-73.pom
+2026-08-03T19:51:23.401520Z 01E #11 6.231 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/73/commons-parent-73.pom (78 kB at 971 kB/s)
+2026-08-03T19:51:23.401521Z 01E #11 6.247 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/33/apache-33.pom
+2026-08-03T19:51:23.553854Z 01E #11 6.318 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/33/apache-33.pom (24 kB at 341 kB/s)
+2026-08-03T19:51:23.553859Z 01E #11 6.337 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.11.0/junit-bom-5.11.0.pom
+2026-08-03T19:51:23.553860Z 01E #11 6.400 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.11.0/junit-bom-5.11.0.pom (5.6 kB at 90 kB/s)
+2026-08-03T19:51:23.667322Z 01E #11 6.418 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar
+2026-08-03T19:51:23.667325Z 01E #11 6.513 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar (674 kB at 7.0 MB/s)
+2026-08-03T19:51:23.774066Z 01E #11 6.517 [INFO] 
+2026-08-03T19:51:23.774068Z 01E #11 6.517 [INFO] --- resources:3.3.1:resources (default-resources) @ ci-triage-fixtures ---
+2026-08-03T19:51:23.774079Z 01E #11 6.542 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.26/plexus-interpolation-1.26.pom
+2026-08-03T19:51:23.774080Z 01E #11 6.619 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.26/plexus-interpolation-1.26.pom (2.7 kB at 34 kB/s)
+2026-08-03T19:51:23.922457Z 01E #11 6.632 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/5.1/plexus-5.1.pom
+2026-08-03T19:51:23.922465Z 01E #11 6.692 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/5.1/plexus-5.1.pom (23 kB at 375 kB/s)
+2026-08-03T19:51:23.922466Z 01E #11 6.703 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.pom
+2026-08-03T19:51:23.922467Z 01E #11 6.767 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.pom (8.8 kB at 137 kB/s)
+2026-08-03T19:51:24.072290Z 01E #11 6.778 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/10/plexus-10.pom
+2026-08-03T19:51:24.072294Z 01E #11 6.840 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/10/plexus-10.pom (25 kB at 410 kB/s)
+2026-08-03T19:51:24.072296Z 01E #11 6.850 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.3.1/maven-filtering-3.3.1.pom
+2026-08-03T19:51:24.072297Z 01E #11 6.918 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.3.1/maven-filtering-3.3.1.pom (6.0 kB at 89 kB/s)
+2026-08-03T19:51:24.243122Z 01E #11 6.930 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/39/maven-shared-components-39.pom
+2026-08-03T19:51:24.243128Z 01E #11 6.996 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/39/maven-shared-components-39.pom (3.2 kB at 49 kB/s)
+2026-08-03T19:51:24.243130Z 01E #11 7.016 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.pom
+2026-08-03T19:51:24.243131Z 01E #11 7.089 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.pom (612 B at 8.4 kB/s)
+2026-08-03T19:51:24.386193Z 01E #11 7.098 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.pom
+2026-08-03T19:51:24.386200Z 01E #11 7.158 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.pom (2.7 kB at 46 kB/s)
+2026-08-03T19:51:24.386201Z 01E #11 7.166 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/1.7.36/slf4j-parent-1.7.36.pom
+2026-08-03T19:51:24.386202Z 01E #11 7.232 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/1.7.36/slf4j-parent-1.7.36.pom (14 kB at 214 kB/s)
+2026-08-03T19:51:24.524955Z 01E #11 7.241 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/plexus/plexus-build-api/0.0.7/plexus-build-api-0.0.7.pom
+2026-08-03T19:51:24.524962Z 01E #11 7.305 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/plexus/plexus-build-api/0.0.7/plexus-build-api-0.0.7.pom (3.2 kB at 50 kB/s)
+2026-08-03T19:51:24.524963Z 01E #11 7.311 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/spice/spice-parent/15/spice-parent-15.pom
+2026-08-03T19:51:24.524964Z 01E #11 7.371 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/spice/spice-parent/15/spice-parent-15.pom (8.4 kB at 139 kB/s)
+2026-08-03T19:51:24.667208Z 01E #11 7.378 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/forge/forge-parent/5/forge-parent-5.pom
+2026-08-03T19:51:24.667213Z 01E #11 7.440 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/forge/forge-parent/5/forge-parent-5.pom (8.4 kB at 135 kB/s)
+2026-08-03T19:51:24.667214Z 01E #11 7.450 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.0/plexus-utils-3.5.0.pom
+2026-08-03T19:51:24.667215Z 01E #11 7.513 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.0/plexus-utils-3.5.0.pom (8.0 kB at 127 kB/s)
+2026-08-03T19:51:24.816207Z 01E #11 7.525 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.pom
+2026-08-03T19:51:24.816209Z 01E #11 7.590 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.pom (20 kB at 304 kB/s)
+2026-08-03T19:51:24.816210Z 01E #11 7.597 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/52/commons-parent-52.pom
+2026-08-03T19:51:24.816211Z 01E #11 7.661 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/52/commons-parent-52.pom (79 kB at 1.2 MB/s)
+2026-08-03T19:51:24.961780Z 01E #11 7.675 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/23/apache-23.pom
+2026-08-03T19:51:24.961783Z 01E #11 7.737 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/23/apache-23.pom (18 kB at 297 kB/s)
+2026-08-03T19:51:24.961784Z 01E #11 7.747 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.7.2/junit-bom-5.7.2.pom
+2026-08-03T19:51:24.961785Z 01E #11 7.808 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.7.2/junit-bom-5.7.2.pom (5.1 kB at 84 kB/s)
+2026-08-03T19:51:25.112625Z 01E #11 7.816 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+2026-08-03T19:51:25.112633Z 01E #11 7.882 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom (31 kB at 465 kB/s)
+2026-08-03T19:51:25.112634Z 01E #11 7.895 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.7.1/junit-bom-5.7.1.pom
+2026-08-03T19:51:25.112635Z 01E #11 7.958 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.7.1/junit-bom-5.7.1.pom (5.1 kB at 80 kB/s)
+2026-08-03T19:51:25.245974Z 01E #11 7.983 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.26/plexus-interpolation-1.26.jar
+2026-08-03T19:51:25.245979Z 01E #11 7.985 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.jar
+2026-08-03T19:51:25.245980Z 01E #11 7.988 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.3.1/maven-filtering-3.3.1.jar
+2026-08-03T19:51:25.245981Z 01E #11 7.990 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.jar
+2026-08-03T19:51:25.245982Z 01E #11 7.992 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+2026-08-03T19:51:25.245983Z 01E #11 8.092 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interpolation/1.26/plexus-interpolation-1.26.jar (85 kB at 776 kB/s)
+2026-08-03T19:51:25.415861Z 01E #11 8.095 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/plexus/plexus-build-api/0.0.7/plexus-build-api-0.0.7.jar
+2026-08-03T19:51:25.415863Z 01E #11 8.164 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/plexus/plexus-build-api/0.0.7/plexus-build-api-0.0.7.jar (8.5 kB at 49 kB/s)
+2026-08-03T19:51:25.415865Z 01E #11 8.165 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar
+2026-08-03T19:51:25.415866Z 01E #11 8.262 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar (327 kB at 1.2 MB/s)
+2026-08-03T19:51:25.660136Z 01E #11 8.264 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar
+2026-08-03T19:51:25.660137Z 01E #11 8.353 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar (587 kB at 1.6 MB/s)
+2026-08-03T19:51:28.499109Z 01E #11 11.35 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.jar (2.5 kB at 743 B/s)
+2026-08-03T19:51:28.600203Z 01E #11 11.45 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.3.1/maven-filtering-3.3.1.jar (55 kB at 16 kB/s)
+2026-08-03T19:51:28.767297Z 01E #11 11.49 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar (41 kB at 12 kB/s)
+2026-08-03T19:51:28.767301Z 01E #11 11.50 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.jar (269 kB at 77 kB/s)
+2026-08-03T19:51:28.767301Z 01E #11 11.61 [INFO] skip non existing resourceDirectory /build/src/main/resources
+2026-08-03T19:51:28.911499Z 01E #11 11.62 [INFO] 
+2026-08-03T19:51:28.911500Z 01E #11 11.62 [INFO] --- compiler:3.13.0:compile (default-compile) @ ci-triage-fixtures ---
+2026-08-03T19:51:28.911501Z 01E #11 11.63 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.pom
+2026-08-03T19:51:28.911502Z 01E #11 11.69 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.pom (5.9 kB at 98 kB/s)
+2026-08-03T19:51:28.911503Z 01E #11 11.70 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.pom
+2026-08-03T19:51:28.911504Z 01E #11 11.76 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.pom (4.7 kB at 79 kB/s)
+2026-08-03T19:51:29.048228Z 01E #11 11.76 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/19/maven-shared-components-19.pom
+2026-08-03T19:51:29.048232Z 01E #11 11.83 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/19/maven-shared-components-19.pom (6.4 kB at 98 kB/s)
+2026-08-03T19:51:29.048234Z 01E #11 11.84 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.2.0/plexus-java-1.2.0.pom
+2026-08-03T19:51:29.048235Z 01E #11 11.89 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.2.0/plexus-java-1.2.0.pom (4.3 kB at 75 kB/s)
+2026-08-03T19:51:29.177044Z 01E #11 11.90 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-languages/1.2.0/plexus-languages-1.2.0.pom
+2026-08-03T19:51:29.177048Z 01E #11 11.96 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-languages/1.2.0/plexus-languages-1.2.0.pom (3.2 kB at 56 kB/s)
+2026-08-03T19:51:29.177049Z 01E #11 11.96 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/15/plexus-15.pom
+2026-08-03T19:51:29.177050Z 01E #11 12.02 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/15/plexus-15.pom (28 kB at 479 kB/s)
+2026-08-03T19:51:29.316176Z 01E #11 12.03 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.0/junit-bom-5.10.0.pom
+2026-08-03T19:51:29.316180Z 01E #11 12.09 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.0/junit-bom-5.10.0.pom (5.6 kB at 101 kB/s)
+2026-08-03T19:51:29.316181Z 01E #11 12.10 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.6/asm-9.6.pom
+2026-08-03T19:51:29.316182Z 01E #11 12.16 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.6/asm-9.6.pom (2.4 kB at 42 kB/s)
+2026-08-03T19:51:29.453567Z 01E #11 12.17 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom
+2026-08-03T19:51:29.453590Z 01E #11 12.23 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom (11 kB at 188 kB/s)
+2026-08-03T19:51:29.453591Z 01E #11 12.24 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.0.3/qdox-2.0.3.pom
+2026-08-03T19:51:29.453592Z 01E #11 12.30 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.0.3/qdox-2.0.3.pom (17 kB at 274 kB/s)
+2026-08-03T19:51:29.603330Z 01E #11 12.32 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom
+2026-08-03T19:51:29.603332Z 01E #11 12.38 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom (6.6 kB at 109 kB/s)
+2026-08-03T19:51:29.603334Z 01E #11 12.39 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.15.0/plexus-compiler-api-2.15.0.pom
+2026-08-03T19:51:29.603335Z 01E #11 12.45 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.15.0/plexus-compiler-api-2.15.0.pom (1.4 kB at 21 kB/s)
+2026-08-03T19:51:29.734498Z 01E #11 12.46 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler/2.15.0/plexus-compiler-2.15.0.pom
+2026-08-03T19:51:29.734499Z 01E #11 12.52 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler/2.15.0/plexus-compiler-2.15.0.pom (7.6 kB at 129 kB/s)
+2026-08-03T19:51:29.734500Z 01E #11 12.52 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/17/plexus-17.pom
+2026-08-03T19:51:29.734501Z 01E #11 12.58 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/17/plexus-17.pom (28 kB at 486 kB/s)
+2026-08-03T19:51:29.870372Z 01E #11 12.59 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.pom
+2026-08-03T19:51:29.870376Z 01E #11 12.65 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.pom (8.7 kB at 149 kB/s)
+2026-08-03T19:51:29.870377Z 01E #11 12.66 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/13/plexus-13.pom
+2026-08-03T19:51:29.870378Z 01E #11 12.72 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/13/plexus-13.pom (27 kB at 464 kB/s)
+2026-08-03T19:51:30.015433Z 01E #11 12.74 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.9.3/junit-bom-5.9.3.pom
+2026-08-03T19:51:30.015438Z 01E #11 12.79 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.9.3/junit-bom-5.9.3.pom (5.6 kB at 95 kB/s)
+2026-08-03T19:51:30.015439Z 01E #11 12.80 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.15.0/plexus-compiler-manager-2.15.0.pom
+2026-08-03T19:51:30.015440Z 01E #11 12.86 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.15.0/plexus-compiler-manager-2.15.0.pom (1.3 kB at 23 kB/s)
+2026-08-03T19:51:30.157650Z 01E #11 12.87 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.0/plexus-xml-3.0.0.pom
+2026-08-03T19:51:30.157654Z 01E #11 12.93 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.0/plexus-xml-3.0.0.pom (3.7 kB at 63 kB/s)
+2026-08-03T19:51:30.157655Z 01E #11 12.95 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.15.0/plexus-compiler-javac-2.15.0.pom
+2026-08-03T19:51:30.157656Z 01E #11 13.00 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.15.0/plexus-compiler-javac-2.15.0.pom (1.3 kB at 20 kB/s)
+2026-08-03T19:51:30.257994Z 01E #11 13.01 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compilers/2.15.0/plexus-compilers-2.15.0.pom
+2026-08-03T19:51:30.257999Z 01E #11 13.07 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compilers/2.15.0/plexus-compilers-2.15.0.pom (1.6 kB at 25 kB/s)
+2026-08-03T19:51:30.258001Z 01E #11 13.09 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.jar
+2026-08-03T19:51:30.258002Z 01E #11 13.09 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.jar
+2026-08-03T19:51:30.258004Z 01E #11 13.09 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.2.0/plexus-java-1.2.0.jar
+2026-08-03T19:51:30.258005Z 01E #11 13.10 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.6/asm-9.6.jar
+2026-08-03T19:51:30.258006Z 01E #11 13.10 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.0.3/qdox-2.0.3.jar
+2026-08-03T19:51:30.370547Z 01E #11 13.16 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.jar (14 kB at 178 kB/s)
+2026-08-03T19:51:30.370549Z 01E #11 13.16 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.15.0/plexus-compiler-api-2.15.0.jar
+2026-08-03T19:51:30.370551Z 01E #11 13.16 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.jar (151 kB at 1.9 MB/s)
+2026-08-03T19:51:30.370553Z 01E #11 13.16 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.15.0/plexus-compiler-manager-2.15.0.jar
+2026-08-03T19:51:30.370554Z 01E #11 13.17 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.2.0/plexus-java-1.2.0.jar (58 kB at 747 kB/s)
+2026-08-03T19:51:30.370556Z 01E #11 13.17 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.0/plexus-xml-3.0.0.jar
+2026-08-03T19:51:30.370557Z 01E #11 13.20 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/qdox/qdox/2.0.3/qdox-2.0.3.jar (334 kB at 3.3 MB/s)
+2026-08-03T19:51:30.370558Z 01E #11 13.20 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.15.0/plexus-compiler-javac-2.15.0.jar
+2026-08-03T19:51:30.370559Z 01E #11 13.22 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.15.0/plexus-compiler-manager-2.15.0.jar (5.2 kB at 45 kB/s)
+2026-08-03T19:51:30.370561Z 01E #11 13.22 [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.jar
+2026-08-03T19:51:30.537445Z 01E #11 13.22 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-xml/3.0.0/plexus-xml-3.0.0.jar (93 kB at 782 kB/s)
+2026-08-03T19:51:30.537449Z 01E #11 13.22 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.6/asm-9.6.jar (124 kB at 973 kB/s)
+2026-08-03T19:51:30.537449Z 01E #11 13.23 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.15.0/plexus-compiler-api-2.15.0.jar (29 kB at 227 kB/s)
+2026-08-03T19:51:30.537450Z 01E #11 13.27 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.15.0/plexus-compiler-javac-2.15.0.jar (26 kB at 157 kB/s)
+2026-08-03T19:51:30.537451Z 01E #11 13.27 [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.jar (192 kB at 1.1 MB/s)
+2026-08-03T19:51:30.537478Z 01E #11 13.38 [INFO] Recompiling the module because of changed dependency.
+2026-08-03T19:51:30.654839Z 01E #11 13.40 [INFO] Compiling 1 source file with javac [debug release 21] to target/classes
+2026-08-03T19:51:30.654841Z 01E #11 13.40 [INFO] -------------------------------------------------------------
+2026-08-03T19:51:30.654842Z 01E #11 13.40 [ERROR] COMPILATION ERROR : 
+2026-08-03T19:51:30.654843Z 01E #11 13.40 [INFO] -------------------------------------------------------------
+2026-08-03T19:51:30.654844Z 01E #11 13.40 [ERROR] No compiler is provided in this environment. Perhaps you are running on a JRE rather than a JDK?
+2026-08-03T19:51:30.654845Z 01E #11 13.40 [INFO] 1 error
+2026-08-03T19:51:30.654846Z 01E #11 13.40 [INFO] -------------------------------------------------------------
+2026-08-03T19:51:30.654847Z 01E #11 13.40 [INFO] ------------------------------------------------------------------------
+2026-08-03T19:51:30.654848Z 01E #11 13.40 [INFO] BUILD FAILURE
+2026-08-03T19:51:30.654849Z 01E #11 13.40 [INFO] ------------------------------------------------------------------------
+2026-08-03T19:51:30.654850Z 01E #11 13.40 [INFO] Total time:  10.863 s
+2026-08-03T19:51:30.654850Z 01E #11 13.41 [INFO] Finished at: 2026-08-03T19:51:30Z
+2026-08-03T19:51:30.654852Z 01E #11 13.41 [INFO] ------------------------------------------------------------------------
+2026-08-03T19:51:30.654852Z 01E #11 13.41 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project ci-triage-fixtures: Compilation failure
+2026-08-03T19:51:30.654853Z 01E #11 13.41 [ERROR] No compiler is provided in this environment. Perhaps you are running on a JRE rather than a JDK?
+2026-08-03T19:51:30.654854Z 01E #11 13.41 [ERROR] -> [Help 1]
+2026-08-03T19:51:30.654855Z 01E #11 13.41 [ERROR] 
+2026-08-03T19:51:30.655094Z 01E #11 13.41 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+2026-08-03T19:51:30.655095Z 01E #11 13.41 [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+2026-08-03T19:51:30.655096Z 01E #11 13.41 [ERROR] 
+2026-08-03T19:51:30.655096Z 01E #11 13.41 [ERROR] For more information about the errors and possible solutions, please read the following articles:
+2026-08-03T19:51:30.655097Z 01E #11 13.41 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+2026-08-03T19:51:30.655098Z 01E #11 ERROR: process "/bin/sh -c mvn -B package" did not complete successfully: exit code: 1
+2026-08-03T19:51:30.740330Z 01E ------
+2026-08-03T19:51:30.740335Z 01E  > [build 6/6] RUN mvn -B package:
+2026-08-03T19:51:30.740336Z 01E 13.41 [INFO] ------------------------------------------------------------------------
+2026-08-03T19:51:30.740337Z 01E 13.41 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project ci-triage-fixtures: Compilation failure
+2026-08-03T19:51:30.740338Z 01E 13.41 [ERROR] No compiler is provided in this environment. Perhaps you are running on a JRE rather than a JDK?
+2026-08-03T19:51:30.740340Z 01E 13.41 [ERROR] -> [Help 1]
+2026-08-03T19:51:30.740340Z 01E 13.41 [ERROR] 
+2026-08-03T19:51:30.740341Z 01E 13.41 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+2026-08-03T19:51:30.740342Z 01E 13.41 [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+2026-08-03T19:51:30.740343Z 01E 13.41 [ERROR] 
+2026-08-03T19:51:30.740344Z 01E 13.41 [ERROR] For more information about the errors and possible solutions, please read the following articles:
+2026-08-03T19:51:30.740345Z 01E 13.41 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+2026-08-03T19:51:30.740346Z 01E ------
+2026-08-03T19:51:30.744742Z 01E Dockerfile:14
+2026-08-03T19:51:30.744747Z 01E --------------------
+2026-08-03T19:51:30.744760Z 01E   12 |     COPY pom.xml .
+2026-08-03T19:51:30.744789Z 01E   13 |     COPY src ./src
+2026-08-03T19:51:30.744789Z 01E   14 | >>> RUN mvn -B package
+2026-08-03T19:51:30.744790Z 01E   15 |     
+2026-08-03T19:51:30.744790Z 01E   16 |     # ---- runtime stage ----
+2026-08-03T19:51:30.744791Z 01E --------------------
+2026-08-03T19:51:30.744792Z 01E ERROR: failed to build: failed to solve: process "/bin/sh -c mvn -B package" did not complete successfully: exit code: 1
+2026-08-03T19:51:30.999837Z 00O section_end:1785786690:step_script[0K
+2026-08-03T19:51:31.002151Z 00O+section_start:1785786691:cleanup_file_variables[0K
+2026-08-03T19:51:31.002165Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+2026-08-03T19:51:31.723337Z 00O section_end:1785786691:cleanup_file_variables[0K
+2026-08-03T19:51:32.660457Z 00O [31;1mERROR: Job failed: exit code 1[0;m
